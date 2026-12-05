@@ -1,4 +1,4 @@
-# Literary Devices · IB English A: Literature HL
+# Annota · Literary devices for IB English A: Literature HL
 
 A static study site to learn literary devices for IB English A: Literature HL
 (poetry, prose, drama, songs): a dictionary illustrated with public-domain passages,
