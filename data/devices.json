@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "families": [
+    {
+      "id": "sound",
+      "en": "Sound",
+      "fr": "Sonorités"
+    },
+    {
+      "id": "imagery",
+      "en": "Imagery and figurative language",
+      "fr": "Images et figures"
+    },
+    {
+      "id": "repetition",
+      "en": "Syntax and repetition",
+      "fr": "Syntaxe et répétition"
+    },
+    {
+      "id": "form",
+      "en": "Structure and form",
+      "fr": "Structure et forme"
+    },
+    {
+      "id": "narrative",
+      "en": "Narrative voice",
+      "fr": "Narration"
+    },
+    {
+      "id": "drama",
+      "en": "Drama and stagecraft",
+      "fr": "Théâtre"
+    }
+  ],
+  "genres": [
+    {
+      "id": "poetry",
+      "en": "Poetry",
+      "fr": "Poésie",
+      "icon": "fa-pencil"
+    },
+    {
+      "id": "prose",
+      "en": "Prose: novel and novella",
+      "fr": "Prose : roman et nouvelle",
+      "icon": "fa-book"
+    },
+    {
+      "id": "drama",
+      "en": "Drama",
+      "fr": "Théâtre",
+      "icon": "fa-users"
+    },
+    {
+      "id": "song",
+      "en": "Songs and lyrics",
+      "fr": "Chansons",
+      "icon": "fa-music"
+    }
+  ],
+  "devices": [
+    {
+      "id": "metaphor",
+      "term": "Metaphor",
+      "fr": "Métaphore",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "Describes one thing as if it were another, without 'like' or 'as'.",
+      "tell": "Says A IS B. If you see 'like' or 'as', it is a simile instead.",
+      "confusedWith": [
+        "simile",
+        "symbol",
+        "personification"
+      ],
+      "effects": [
+        "transfers the qualities of B onto A in a compressed, forceful way",
+        "makes an abstract idea concrete and easier to picture",
+        "can be extended across several lines to build an argument (extended metaphor, conceit)"
+      ],
+      "frExample": {
+        "text": "Ma jeunesse ne fut qu'un ténébreux orage",
+        "author": "Charles Baudelaire",
+        "work": "« L'Ennemi », Les Fleurs du mal",
+        "year": 1857
+      }
+    },
+    {
+      "id": "simile",
+      "term": "Simile",
+      "fr": "Comparaison",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "song"
+      ],
+      "definition": "Compares two different things explicitly, using 'like', 'as' or 'as if'.",
+      "tell": "There is a comparison word: like, as, as if, than, resembles.",
+      "confusedWith": [
+        "metaphor"
+      ],
+      "effects": [
+        "keeps the two things visibly separate, so the comparison feels considered rather than total",
+        "lets the reader see an unexpected likeness and linger on it",
+        "often sets the tone: a gentle simile softens, a grotesque one unsettles"
+      ],
+      "frExample": {
+        "text": "La terre est bleue comme une orange",
+        "author": "Paul Éluard",
+        "work": "L'Amour la poésie",
+        "year": 1929
+      }
+    },
+    {
+      "id": "personification",
+      "term": "Personification",
+      "fr": "Personnification",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "song"
+      ],
+      "definition": "Gives human qualities, actions or feelings to something non-human: an object, an animal, an idea.",
+      "tell": "A non-human thing does or feels something only a person could.",
+      "confusedWith": [
+        "metaphor",
+        "pathetic-fallacy",
+        "apostrophe"
+      ],
+      "effects": [
+        "makes an abstract force (death, time, nature) feel present and active",
+        "invites the reader to relate emotionally to the non-human",
+        "can make the familiar strange or threatening"
+      ],
+      "frExample": {
+        "text": "Sois sage, ô ma Douleur, et tiens-toi plus tranquille.",
+        "author": "Charles Baudelaire",
+        "work": "« Recueillement »",
+        "year": 1861
+      }
+    },
+    {
+      "id": "apostrophe",
+      "term": "Apostrophe",
+      "fr": "Apostrophe",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "drama",
+        "song"
+      ],
+      "definition": "The speaker turns to address someone absent or dead, or a thing or idea that cannot answer.",
+      "tell": "Look for 'O …', a direct 'you/thou' aimed at something that cannot reply.",
+      "confusedWith": [
+        "personification"
+      ],
+      "effects": [
+        "creates emotional intensity, as if the speaker cannot help crying out",
+        "dramatises the speaker's relationship with an idea (death, love, a lost person)",
+        "the silence of the addressee can underline loss or isolation"
+      ],
+      "frExample": {
+        "text": "Sois sage, ô ma Douleur, et tiens-toi plus tranquille.",
+        "author": "Charles Baudelaire",
+        "work": "« Recueillement »",
+        "year": 1861
+      }
+    },
+    {
+      "id": "oxymoron",
+      "term": "Oxymoron",
+      "fr": "Oxymore",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "drama",
+        "prose"
+      ],
+      "definition": "Two contradictory words placed side by side: 'cold fire', 'loving hate'.",
+      "tell": "Contradiction inside a single phrase. A contradiction spread over a whole statement is a paradox; opposites in balanced clauses are an antithesis.",
+      "confusedWith": [
+        "antithesis"
+      ],
+      "effects": [
+        "captures a confused or divided state of mind",
+        "forces the reader to hold two opposites at once",
+        "can sound artificial on purpose, suggesting a pose rather than real feeling"
+      ],
+      "frExample": {
+        "text": "Cette obscure clarté qui tombe des étoiles",
+        "author": "Pierre Corneille",
+        "work": "Le Cid, IV, 3",
+        "year": 1637
+      }
+    },
+    {
+      "id": "antithesis",
+      "term": "Antithesis",
+      "fr": "Antithèse",
+      "family": "repetition",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama"
+      ],
+      "definition": "Opposed ideas placed in balanced, parallel phrases or clauses.",
+      "tell": "Two halves with the same grammar but opposite meaning: best / worst, wisdom / foolishness.",
+      "confusedWith": [
+        "oxymoron",
+        "anaphora"
+      ],
+      "effects": [
+        "sharpens a contrast so the reader cannot miss it",
+        "gives a sentence a memorable, balanced rhythm",
+        "can show a world or a mind torn between extremes"
+      ],
+      "frExample": {
+        "text": "Je vis, je meurs : je me brûle et me noie",
+        "author": "Louise Labé",
+        "work": "Sonnet VIII",
+        "year": 1555
+      }
+    },
+    {
+      "id": "anaphora",
+      "term": "Anaphora",
+      "fr": "Anaphore",
+      "family": "repetition",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "Repetition of the same word or phrase at the start of successive lines, clauses or sentences.",
+      "tell": "The repeated words are at the BEGINNING. At the end, it is epistrophe.",
+      "confusedWith": [
+        "refrain",
+        "antithesis"
+      ],
+      "effects": [
+        "builds rhythm and momentum, like a chant or a speech",
+        "accumulates examples so the idea feels overwhelming or universal",
+        "makes a passage memorable and insistent"
+      ],
+      "frExample": {
+        "text": "Heureux ceux qui sont morts pour la terre charnelle, / Mais pourvu que ce fût dans une juste guerre. / Heureux ceux qui sont morts pour quatre coins de terre,",
+        "author": "Charles Péguy",
+        "work": "Ève",
+        "year": 1913
+      }
+    },
+    {
+      "id": "alliteration",
+      "term": "Alliteration",
+      "fr": "Allitération",
+      "family": "sound",
+      "genres": [
+        "poetry",
+        "prose",
+        "song"
+      ],
+      "definition": "Repetition of the same consonant sound at the start of nearby words.",
+      "tell": "Repeated consonant SOUND (not letter) at the start of words. Repeated vowel sounds are assonance; repeated s/sh sounds are sibilance.",
+      "confusedWith": [
+        "sibilance"
+      ],
+      "effects": [
+        "binds words together so they feel connected in meaning",
+        "creates pace or texture: hard sounds (b, d, k) feel harsh; soft ones (f, l, m) feel smooth",
+        "makes a line musical and easy to remember"
+      ],
+      "frExample": {
+        "text": "Pour qui sont ces serpents qui sifflent sur vos têtes ?",
+        "author": "Jean Racine",
+        "work": "Andromaque, V, 5",
+        "year": 1667
+      }
+    },
+    {
+      "id": "enjambment",
+      "term": "Enjambment",
+      "fr": "Enjambement (rejet, contre-rejet)",
+      "family": "form",
+      "genres": [
+        "poetry",
+        "drama"
+      ],
+      "definition": "A sentence or phrase runs on over the end of a line of verse without a pause.",
+      "tell": "No punctuation at the line end, and the meaning is only complete on the next line. The opposite is an end-stopped line.",
+      "confusedWith": [
+        "caesura"
+      ],
+      "effects": [
+        "creates momentum, pulling the reader forward",
+        "puts weight on the first word of the next line (the French call it the rejet)",
+        "can enact the meaning: overflowing, falling, breaking"
+      ],
+      "frExample": {
+        "text": "Il dort dans le soleil, la main sur sa poitrine / Tranquille.",
+        "author": "Arthur Rimbaud",
+        "work": "« Le Dormeur du val »",
+        "year": 1870
+      }
+    },
+    {
+      "id": "symbol",
+      "term": "Symbol",
+      "fr": "Symbole",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "A concrete object, image or character that stands for a larger, often abstract, idea.",
+      "tell": "The thing is really there in the text (a rose, a light) AND points beyond itself. In a metaphor, B is not really there.",
+      "confusedWith": [
+        "metaphor",
+        "motif"
+      ],
+      "effects": [
+        "lets a text carry several layers of meaning at once",
+        "invites interpretation rather than a single answer",
+        "a symbol that returns becomes a motif and structures the whole work"
+      ],
+      "frExample": {
+        "text": "Le Poète est semblable au prince des nuées",
+        "author": "Charles Baudelaire",
+        "work": "« L'Albatros »",
+        "year": 1861
+      }
+    },
+    {
+      "id": "pathetic-fallacy",
+      "term": "Pathetic fallacy",
+      "fr": "Paysage état d'âme (pas de terme exact)",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama"
+      ],
+      "definition": "Weather or nature that mirrors a character's feelings or the mood of events.",
+      "tell": "The setting seems to feel what the people feel. A storm at a crisis, sunshine at a wedding.",
+      "confusedWith": [
+        "personification"
+      ],
+      "effects": [
+        "externalises inner emotion so the reader feels it through the setting",
+        "builds atmosphere and can foreshadow what is coming",
+        "suggests a world in sympathy (or ironically out of sympathy) with the characters"
+      ],
+      "frExample": {
+        "text": "Il pleure dans mon cœur / Comme il pleut sur la ville",
+        "author": "Paul Verlaine",
+        "work": "Romances sans paroles",
+        "year": 1874
+      }
+    },
+    {
+      "id": "refrain",
+      "term": "Refrain",
+      "fr": "Refrain",
+      "family": "form",
+      "genres": [
+        "song",
+        "poetry"
+      ],
+      "definition": "A line or group of lines repeated at regular intervals, usually at the end of each stanza.",
+      "tell": "Same line comes back across stanzas. Repetition at the start of nearby lines is anaphora.",
+      "confusedWith": [
+        "anaphora"
+      ],
+      "effects": [
+        "gives the poem or song a fixed point the reader returns to",
+        "its meaning can shift as the stanzas around it change",
+        "creates a sense of ritual, inevitability or communal singing"
+      ],
+      "frExample": {
+        "text": "Il y a longtemps que je t'aime, / Jamais je ne t'oublierai.",
+        "author": "Anonyme",
+        "work": "« À la claire fontaine » (chanson traditionnelle)",
+        "year": null
+      }
+    },
+    {
+      "id": "first-person-narrator",
+      "term": "First-person (unreliable) narrator",
+      "fr": "Narrateur interne (non fiable)",
+      "family": "narrative",
+      "genres": [
+        "prose"
+      ],
+      "definition": "The story is told by an 'I' inside it. The narrator is unreliable when the reader has reasons not to trust the account.",
+      "tell": "'I' tells the story. Unreliable if the narrator contradicts themselves, protests too much, or the facts betray them.",
+      "confusedWith": [
+        "dramatic-irony"
+      ],
+      "effects": [
+        "gives intimate access to one mind, with all its limits and biases",
+        "an unreliable narrator makes the reader an active detective",
+        "creates irony between what the narrator says and what we understand"
+      ],
+      "frExample": {
+        "text": "Aujourd'hui, maman est morte. Ou peut-être hier, je ne sais pas.",
+        "author": "Albert Camus",
+        "work": "L'Étranger",
+        "year": 1942,
+        "rights": "short-quote"
+      }
+    },
+    {
+      "id": "foreshadowing",
+      "term": "Foreshadowing",
+      "fr": "Annonce, présage (prolepse si c'est un saut en avant)",
+      "family": "narrative",
+      "genres": [
+        "prose",
+        "drama",
+        "poetry"
+      ],
+      "definition": "A hint, early in a text, of what will happen later.",
+      "tell": "Only visible in hindsight, or obvious to the audience but not the characters.",
+      "confusedWith": [
+        "dramatic-irony"
+      ],
+      "effects": [
+        "builds suspense and a sense of dread",
+        "makes the ending feel inevitable, even fated",
+        "rewards rereading"
+      ]
+    },
+    {
+      "id": "dramatic-irony",
+      "term": "Dramatic irony",
+      "fr": "Ironie dramatique (double énonciation)",
+      "family": "drama",
+      "genres": [
+        "drama",
+        "prose"
+      ],
+      "definition": "The audience knows something a character does not, so the character's words carry a meaning they cannot see.",
+      "tell": "WE know more than the speaker. In verbal irony, the speaker means the opposite of what they say.",
+      "confusedWith": [
+        "foreshadowing",
+        "verbal-irony"
+      ],
+      "effects": [
+        "creates tension as we wait for the truth to land",
+        "makes innocent lines painful or chilling",
+        "positions the audience as helpless witnesses"
+      ]
+    },
+    {
+      "id": "verbal-irony",
+      "term": "Verbal irony",
+      "fr": "Ironie (antiphrase)",
+      "family": "imagery",
+      "genres": [
+        "prose",
+        "drama",
+        "poetry"
+      ],
+      "definition": "Saying one thing while meaning something different, often the opposite.",
+      "tell": "The literal statement and the intended meaning pull apart; the tone gives it away.",
+      "confusedWith": [
+        "dramatic-irony"
+      ],
+      "effects": [
+        "invites the reader to share a critical, knowing view",
+        "lets an author criticise society while seeming to agree with it",
+        "creates humour and distance"
+      ]
+    },
+    {
+      "id": "soliloquy",
+      "term": "Soliloquy",
+      "fr": "Monologue (délibératif)",
+      "family": "drama",
+      "genres": [
+        "drama"
+      ],
+      "definition": "A character alone on stage speaks their thoughts aloud.",
+      "tell": "ALONE and long. A long speech to other characters is a monologue; a short remark the others cannot hear is an aside.",
+      "confusedWith": [
+        "aside"
+      ],
+      "effects": [
+        "gives the audience direct access to a character's inner conflict",
+        "creates intimacy and often dramatic irony",
+        "slows the action to explore a dilemma"
+      ],
+      "frExample": {
+        "text": "Percé jusques au fond du cœur / D'une atteinte imprévue aussi bien que mortelle,",
+        "author": "Pierre Corneille",
+        "work": "Le Cid, I, 6 (stances de Rodrigue)",
+        "year": 1637
+      }
+    },
+    {
+      "id": "aside",
+      "term": "Aside",
+      "fr": "Aparté",
+      "family": "drama",
+      "genres": [
+        "drama"
+      ],
+      "definition": "A short remark spoken to the audience (or to oneself) that the other characters on stage do not hear.",
+      "tell": "Others ARE on stage but do not hear. Often marked '[Aside]'.",
+      "confusedWith": [
+        "soliloquy"
+      ],
+      "effects": [
+        "reveals the gap between what a character says publicly and thinks privately",
+        "makes the audience a confidant",
+        "creates comedy or dramatic irony"
+      ]
+    },
+    {
+      "id": "stichomythia",
+      "term": "Stichomythia",
+      "fr": "Stichomythie",
+      "family": "drama",
+      "genres": [
+        "drama"
+      ],
+      "definition": "Rapid exchange of single lines between two characters, often echoing each other's words.",
+      "tell": "Short alternating lines, usually in conflict, often repeating the same structure.",
+      "confusedWith": [
+        "antithesis"
+      ],
+      "effects": [
+        "speeds up the pace and raises tension",
+        "shows a power struggle: each speaker turns the other's words back on them",
+        "can be comic (wit) or tragic (confrontation)"
+      ],
+      "frExample": {
+        "text": "— À moi, comte, deux mots. — Parle. — Ôte-moi d'un doute.",
+        "author": "Pierre Corneille",
+        "work": "Le Cid, II, 2",
+        "year": 1637
+      }
+    }
+  ]
+}

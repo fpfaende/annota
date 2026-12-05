@@ -1,0 +1,623 @@
+{
+  "version": 1,
+  "examples": [
+    {
+      "id": "world-stage",
+      "genre": "drama",
+      "author": "shakespeare",
+      "work": "As You Like It",
+      "locator": "Act 2, Scene 7 (Jaques)",
+      "year": 1599,
+      "text": "All the world's a stage,\nAnd all the men and women merely players;\nThey have their exits and their entrances,",
+      "context": "The melancholy Jaques compares human life to a play in seven acts, from infancy to old age.",
+      "devices": [
+        {
+          "id": "metaphor",
+          "quote": "All the world's a stage",
+          "note": "Life becomes theatre: people are 'players' with 'exits and entrances', so birth and death look like scripted roles. The metaphor is extended over the whole speech."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=As+You+Like+It+Shakespeare"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "hope-feathers",
+      "genre": "poetry",
+      "author": "dickinson",
+      "work": "\"Hope\" is the thing with feathers",
+      "locator": "lines 1–4",
+      "year": 1891,
+      "text": "\"Hope\" is the thing with feathers -\nThat perches in the soul -\nAnd sings the tune without the words -\nAnd never stops - at all -",
+      "context": "Written around 1861, published after her death. A short lyric defining an abstract feeling.",
+      "devices": [
+        {
+          "id": "metaphor",
+          "quote": "\"Hope\" is the thing with feathers",
+          "note": "Hope becomes a small bird living inside us: fragile, but always singing. Calling it a 'thing' keeps it modest and strange."
+        },
+        {
+          "id": "personification",
+          "quote": "sings the tune without the words",
+          "note": "The bird-hope sings without words: hope works below language, instinctively."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Dickinson+poems"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "red-rose",
+      "genre": "song",
+      "author": "burns",
+      "work": "A Red, Red Rose",
+      "locator": "stanza 1",
+      "year": 1794,
+      "text": "O my Luve is like a red, red rose\nThat's newly sprung in June;\nO my Luve is like the melodie\nThat's sweetly play'd in tune.",
+      "context": "A love song Burns reworked from Scottish folk material, written to be sung.",
+      "devices": [
+        {
+          "id": "simile",
+          "quote": "my Luve is like a red, red rose",
+          "note": "Love is compared to a fresh June rose: beautiful, vivid, but also brief, like a flower in season."
+        },
+        {
+          "id": "anaphora",
+          "quote": "O my Luve is like",
+          "note": "The repeated opening line gives the song its singable, balanced shape."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Burns+poems+songs"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "daffodils",
+      "genre": "poetry",
+      "author": "wordsworth",
+      "work": "I Wandered Lonely as a Cloud",
+      "locator": "stanza 1",
+      "year": 1807,
+      "text": "I wandered lonely as a cloud\nThat floats on high o'er vales and hills,\nWhen all at once I saw a crowd,\nA host, of golden daffodils;\nBeside the lake, beneath the trees,\nFluttering and dancing in the breeze.",
+      "context": "Based on a walk with his sister Dorothy in the Lake District in 1802.",
+      "devices": [
+        {
+          "id": "simile",
+          "quote": "lonely as a cloud",
+          "note": "The speaker is detached and drifting, like a cloud: solitary but also part of nature."
+        },
+        {
+          "id": "personification",
+          "quote": "Fluttering and dancing in the breeze",
+          "note": "The flowers 'dance' like a joyful 'crowd', so nature offers the company the lonely speaker lacks."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Wordsworth+poems+1807"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "stop-for-death",
+      "genre": "poetry",
+      "author": "dickinson",
+      "work": "Because I could not stop for Death",
+      "locator": "stanza 1",
+      "year": 1890,
+      "text": "Because I could not stop for Death -\nHe kindly stopped for me -\nThe Carriage held but just Ourselves -\nAnd Immortality.",
+      "context": "The speaker, already dead, remembers a carriage ride with Death towards eternity.",
+      "devices": [
+        {
+          "id": "personification",
+          "quote": "He kindly stopped for me",
+          "note": "Death is a polite gentleman caller, not a terror. The calm courtesy makes dying seem gentle, and slightly unsettling."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Dickinson+poems"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "death-be-not-proud",
+      "genre": "poetry",
+      "author": "donne",
+      "work": "Holy Sonnet X (\"Death, be not proud\")",
+      "locator": "lines 1–2",
+      "year": 1633,
+      "text": "Death, be not proud, though some have called thee\nMighty and dreadful, for thou art not so;",
+      "context": "A religious sonnet arguing that death has no real power, because the soul wakes to eternal life.",
+      "devices": [
+        {
+          "id": "apostrophe",
+          "quote": "Death, be not proud",
+          "note": "Addressing Death directly, like an arrogant rival, lets the speaker defy and belittle it."
+        },
+        {
+          "id": "enjambment",
+          "quote": "called thee\nMighty",
+          "note": "'Mighty' is pushed to the start of line 2, weighted, then immediately denied: 'thou art not so'."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Donne+poems"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "mariner",
+      "genre": "poetry",
+      "author": "coleridge",
+      "work": "The Rime of the Ancient Mariner",
+      "locator": "Part II",
+      "year": 1798,
+      "text": "The fair breeze blew, the white foam flew,\nThe furrow followed free;\nWe were the first that ever burst\nInto that silent sea.",
+      "context": "The ship sails into the Pacific, just before it is becalmed as punishment for killing the albatross.",
+      "devices": [
+        {
+          "id": "alliteration",
+          "quote": "The furrow followed free",
+          "note": "The soft, repeated f sounds imitate the easy rush of the ship before it stops dead."
+        },
+        {
+          "id": "enjambment",
+          "quote": "ever burst\nInto that silent sea",
+          "note": "The line 'bursts' over the line break into the silence: the form performs the meaning."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Rime+of+the+Ancient+Mariner"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "endymion",
+      "genre": "poetry",
+      "author": "keats",
+      "work": "Endymion",
+      "locator": "Book I, lines 1–3",
+      "year": 1818,
+      "text": "A thing of beauty is a joy for ever:\nIts loveliness increases; it will never\nPass into nothingness;",
+      "context": "The opening of a long mythological poem; Keats states his belief in the lasting power of beauty.",
+      "devices": [
+        {
+          "id": "enjambment",
+          "quote": "it will never\nPass into nothingness",
+          "note": "'never' hangs at the line end, then the sentence carries on: beauty literally does not stop at the boundary."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Keats+Endymion"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "london",
+      "genre": "poetry",
+      "author": "blake",
+      "work": "London (Songs of Experience)",
+      "locator": "stanza 2",
+      "year": 1794,
+      "text": "In every cry of every Man,\nIn every Infants cry of fear,\nIn every voice: in every ban,\nThe mind-forg'd manacles I hear",
+      "context": "The speaker walks through industrial London and hears suffering everywhere.",
+      "devices": [
+        {
+          "id": "anaphora",
+          "quote": "In every",
+          "note": "The hammering 'In every' makes the misery total and inescapable, like the city itself."
+        },
+        {
+          "id": "alliteration",
+          "quote": "mind-forg'd manacles",
+          "note": "The heavy m sounds clamp the phrase together, like the chains it describes."
+        },
+        {
+          "id": "metaphor",
+          "quote": "mind-forg'd manacles",
+          "note": "People are chained by ideas (religion, law, habit) that they made themselves."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Songs+of+Innocence+and+of+Experience"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "two-cities",
+      "genre": "prose",
+      "author": "dickens",
+      "work": "A Tale of Two Cities",
+      "locator": "Book 1, Chapter 1",
+      "year": 1859,
+      "text": "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity,",
+      "context": "The opening of a historical novel set in London and Paris before and during the French Revolution.",
+      "devices": [
+        {
+          "id": "anaphora",
+          "quote": "it was the",
+          "note": "The repeated 'it was the' sounds like a sermon or a history lesson, and builds an endless list."
+        },
+        {
+          "id": "antithesis",
+          "quote": "the best of times, it was the worst of times",
+          "note": "Each pair cancels out: the age is defined by extremes, preparing a novel of two cities and divided loyalties."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/98"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "sick-rose",
+      "genre": "poetry",
+      "author": "blake",
+      "work": "The Sick Rose (Songs of Experience)",
+      "locator": "lines 1–4",
+      "year": 1794,
+      "text": "O Rose thou art sick.\nThe invisible worm,\nThat flies in the night\nIn the howling storm:",
+      "context": "An eight-line poem in Songs of Experience; the rose is destroyed by a secret 'dark secret love'.",
+      "devices": [
+        {
+          "id": "symbol",
+          "quote": "O Rose thou art sick",
+          "note": "The rose is a real flower but suggests love, beauty or innocence corrupted by something hidden (the worm)."
+        },
+        {
+          "id": "apostrophe",
+          "quote": "O Rose",
+          "note": "The speaker addresses the flower directly, as if warning a person."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Songs+of+Innocence+and+of+Experience"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "rj-oxymoron",
+      "genre": "drama",
+      "author": "shakespeare",
+      "work": "Romeo and Juliet",
+      "locator": "Act 1, Scene 1 (Romeo)",
+      "year": 1597,
+      "text": "O brawling love, O loving hate,\nO anything of nothing first create!\nO heavy lightness, serious vanity,\nMisshapen chaos of well-seeming forms,\nFeather of lead, bright smoke, cold fire, sick health,",
+      "context": "Romeo, lovesick for Rosaline, reacts to news of the street fight between the Montagues and Capulets.",
+      "devices": [
+        {
+          "id": "oxymoron",
+          "quote": "Feather of lead, bright smoke, cold fire, sick health",
+          "note": "The pile-up of contradictions shows Romeo's confusion, and perhaps that his love for Rosaline is more pose than feeling."
+        },
+        {
+          "id": "anaphora",
+          "quote": "O brawling love, O loving hate",
+          "note": "The repeated 'O' gives the speech a melodramatic, sighing rhythm."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1513"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "great-expectations-weather",
+      "genre": "prose",
+      "author": "dickens",
+      "work": "Great Expectations",
+      "locator": "Chapter 39",
+      "year": 1861,
+      "verified": false,
+      "text": "It was wretched weather; stormy and wet, stormy and wet; and mud, mud, mud, deep in all the streets.",
+      "context": "Pip, now a gentleman in London, is alone on the night his secret benefactor, the convict Magwitch, returns.",
+      "devices": [
+        {
+          "id": "pathetic-fallacy",
+          "quote": "It was wretched weather; stormy and wet",
+          "note": "The storm prepares the crisis: the weather turns violent just before Pip's comfortable illusions are destroyed."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      },
+      "rights": "public-domain"
+    },
+    {
+      "id": "pp-opening",
+      "genre": "prose",
+      "author": "austen",
+      "work": "Pride and Prejudice",
+      "locator": "Chapter 1",
+      "year": 1813,
+      "text": "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+      "context": "The famous first sentence; the chapter shows Mrs Bennet eager to marry her daughters to a rich newcomer.",
+      "devices": [
+        {
+          "id": "verbal-irony",
+          "quote": "It is a truth universally acknowledged",
+          "note": "The grand tone pretends to state a law of nature, but the real 'truth' is the reverse: families with daughters want a rich husband."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1342"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "tell-tale",
+      "genre": "prose",
+      "author": "poe",
+      "work": "The Tell-Tale Heart",
+      "locator": "opening",
+      "year": 1843,
+      "text": "True!—nervous—very, very dreadfully nervous I had been and am; but why will you say that I am mad?",
+      "context": "A short story narrated by a murderer who insists he is sane while describing his crime.",
+      "devices": [
+        {
+          "id": "first-person-narrator",
+          "quote": "why will you say that I am mad?",
+          "note": "He denies madness in broken, frantic syntax: the way he speaks proves the opposite of what he says."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Poe+Tell-Tale+Heart"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "rj-stars",
+      "genre": "drama",
+      "author": "shakespeare",
+      "work": "Romeo and Juliet",
+      "locator": "Act 1, Scene 4 (Romeo)",
+      "year": 1597,
+      "text": "I fear, too early: for my mind misgives\nSome consequence yet hanging in the stars\nShall bitterly begin his fearful date\nWith this night's revels",
+      "context": "Romeo hesitates before going to the Capulet party, where he will meet Juliet.",
+      "devices": [
+        {
+          "id": "foreshadowing",
+          "quote": "Some consequence yet hanging in the stars",
+          "note": "Romeo senses that the party will start a chain of events ending in death; the audience, told by the Prologue, already knows."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1513"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "macbeth-duncan",
+      "genre": "drama",
+      "author": "shakespeare",
+      "work": "Macbeth",
+      "locator": "Act 1, Scene 4 (Duncan)",
+      "year": 1606,
+      "text": "There's no art\nTo find the mind's construction in the face:\nHe was a gentleman on whom I built\nAn absolute trust.",
+      "context": "King Duncan speaks of the traitor Cawdor, just before Macbeth, who will murder him, enters.",
+      "devices": [
+        {
+          "id": "dramatic-irony",
+          "quote": "He was a gentleman on whom I built\nAn absolute trust",
+          "note": "Duncan repeats his mistake at once: we know Macbeth already imagines killing him."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1533"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "to-be",
+      "genre": "drama",
+      "author": "shakespeare",
+      "work": "Hamlet",
+      "locator": "Act 3, Scene 1 (Hamlet)",
+      "year": 1600,
+      "text": "To be, or not to be: that is the question:\nWhether 'tis nobler in the mind to suffer\nThe slings and arrows of outrageous fortune,\nOr to take arms against a sea of troubles,",
+      "context": "Hamlet, alone, weighs life against death while unsure whether to avenge his father.",
+      "devices": [
+        {
+          "id": "soliloquy",
+          "quote": "To be, or not to be: that is the question",
+          "note": "Alone on stage, Hamlet thinks aloud: we watch indecision from inside."
+        },
+        {
+          "id": "antithesis",
+          "quote": "To be, or not to be",
+          "note": "The whole dilemma fits in a balanced pair of opposites."
+        },
+        {
+          "id": "metaphor",
+          "quote": "a sea of troubles",
+          "note": "Troubles are an ocean: fighting them is as hopeless as taking arms against the sea."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1524"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "hamlet-aside",
+      "genre": "drama",
+      "author": "shakespeare",
+      "work": "Hamlet",
+      "locator": "Act 1, Scene 2",
+      "year": 1600,
+      "text": "KING. But now, my cousin Hamlet, and my son,—\nHAMLET. [Aside.] A little more than kin, and less than kind.",
+      "context": "Claudius, Hamlet's uncle and now stepfather, greets him warmly in front of the court.",
+      "devices": [
+        {
+          "id": "aside",
+          "quote": "A little more than kin, and less than kind",
+          "note": "Hamlet's first words are hidden from the court: from the start, he says one thing publicly and another privately."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1524"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "hamlet-closet",
+      "genre": "drama",
+      "author": "shakespeare",
+      "work": "Hamlet",
+      "locator": "Act 3, Scene 4",
+      "year": 1600,
+      "text": "QUEEN. Hamlet, thou hast thy father much offended.\nHAMLET. Mother, you have my father much offended.\nQUEEN. Come, come, you answer with an idle tongue.\nHAMLET. Go, go, you question with a wicked tongue.",
+      "context": "Hamlet confronts his mother Gertrude in her room after the play-within-the-play.",
+      "devices": [
+        {
+          "id": "stichomythia",
+          "quote": "Come, come, you answer with an idle tongue",
+          "note": "Each line is twisted back by the other speaker: 'thy father' (Claudius) becomes 'my father' (the murdered king), 'come, come' becomes 'go, go'."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/1524"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "wind-and-rain",
+      "genre": "song",
+      "author": "shakespeare",
+      "work": "Twelfth Night (Feste's song)",
+      "locator": "Act 5, Scene 1",
+      "year": 1601,
+      "text": "When that I was and a little tiny boy,\nWith hey, ho, the wind and the rain,\nA foolish thing was but a toy,\nFor the rain it raineth every day.",
+      "context": "The clown Feste sings alone on stage to close the comedy, with a melancholy note.",
+      "devices": [
+        {
+          "id": "refrain",
+          "quote": "With hey, ho, the wind and the rain",
+          "note": "The refrain returns in every stanza as life goes from childhood to old age; the rain never changes."
+        },
+        {
+          "id": "pathetic-fallacy",
+          "quote": "the rain it raineth every day",
+          "note": "Endless rain gives a wistful mood to the end of a happy comedy."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Twelfth+Night+Shakespeare"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "auld-lang-syne",
+      "genre": "song",
+      "author": "burns",
+      "work": "Auld Lang Syne",
+      "locator": "chorus",
+      "year": 1788,
+      "text": "For auld lang syne, my dear,\nFor auld lang syne,\nWe'll tak a cup o' kindness yet,\nFor auld lang syne.",
+      "context": "Burns wrote down and extended an old Scots song; it is now sung worldwide at New Year.",
+      "devices": [
+        {
+          "id": "refrain",
+          "quote": "For auld lang syne",
+          "note": "'For old times' sake' returns again and again, turning memory into a shared ritual."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Burns+poems+songs"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "eveline",
+      "genre": "prose",
+      "author": "joyce",
+      "work": "Eveline (Dubliners)",
+      "locator": "opening sentence",
+      "year": 1914,
+      "text": "She sat at the window watching the evening invade the avenue.",
+      "context": "A young Dublin woman must decide whether to leave home and emigrate with her lover.",
+      "devices": [
+        {
+          "id": "personification",
+          "quote": "the evening invade the avenue",
+          "note": "Evening 'invades' like an army: darkness and paralysis close in on Eveline before she has even moved."
+        }
+      ],
+      "source": {
+        "label": "Project Gutenberg",
+        "url": "https://www.gutenberg.org/ebooks/search/?query=Joyce+Dubliners"
+      },
+      "rights": "public-domain",
+      "verified": false
+    },
+    {
+      "id": "dylan-times",
+      "genre": "song",
+      "author": null,
+      "authorName": "Bob Dylan",
+      "work": "The Times They Are A-Changin'",
+      "locator": "refrain, one line",
+      "year": 1964,
+      "rights": "short-quote",
+      "text": "For the times they are a-changin'",
+      "context": "A 1960s protest song addressed to parents, politicians and critics. Lyrics are under copyright: only the refrain line is quoted here, for analysis.",
+      "devices": [
+        {
+          "id": "refrain",
+          "quote": "For the times they are a-changin'",
+          "note": "Each stanza warns a different group, then lands on the same line, which makes change sound unstoppable."
+        }
+      ],
+      "source": {
+        "label": "Official lyrics",
+        "url": "https://www.bobdylan.com/songs/times-they-are-changin/"
+      },
+      "verified": false
+    }
+  ]
+}
