@@ -87,7 +87,10 @@
         "author": "Charles Baudelaire",
         "work": "« L'Ennemi », Les Fleurs du mal",
         "year": 1857
-      }
+      },
+      "aliases": [
+        "métaphore"
+      ]
     },
     {
       "id": "simile",
@@ -114,7 +117,10 @@
         "author": "Paul Éluard",
         "work": "L'Amour la poésie",
         "year": 1929
-      }
+      },
+      "aliases": [
+        "comparison"
+      ]
     },
     {
       "id": "personification",
@@ -143,7 +149,10 @@
         "author": "Charles Baudelaire",
         "work": "« Recueillement »",
         "year": 1861
-      }
+      },
+      "aliases": [
+        "personnification"
+      ]
     },
     {
       "id": "apostrophe",
@@ -170,7 +179,8 @@
         "author": "Charles Baudelaire",
         "work": "« Recueillement »",
         "year": 1861
-      }
+      },
+      "aliases": []
     },
     {
       "id": "oxymoron",
@@ -197,7 +207,8 @@
         "author": "Pierre Corneille",
         "work": "Le Cid, IV, 3",
         "year": 1637
-      }
+      },
+      "aliases": []
     },
     {
       "id": "antithesis",
@@ -225,7 +236,8 @@
         "author": "Louise Labé",
         "work": "Sonnet VIII",
         "year": 1555
-      }
+      },
+      "aliases": []
     },
     {
       "id": "anaphora",
@@ -254,7 +266,8 @@
         "author": "Charles Péguy",
         "work": "Ève",
         "year": 1913
-      }
+      },
+      "aliases": []
     },
     {
       "id": "alliteration",
@@ -281,7 +294,8 @@
         "author": "Jean Racine",
         "work": "Andromaque, V, 5",
         "year": 1667
-      }
+      },
+      "aliases": []
     },
     {
       "id": "enjambment",
@@ -307,7 +321,11 @@
         "author": "Arthur Rimbaud",
         "work": "« Le Dormeur du val »",
         "year": 1870
-      }
+      },
+      "aliases": [
+        "enjambement",
+        "run-on line"
+      ]
     },
     {
       "id": "symbol",
@@ -336,7 +354,10 @@
         "author": "Charles Baudelaire",
         "work": "« L'Albatros »",
         "year": 1861
-      }
+      },
+      "aliases": [
+        "symbolism"
+      ]
     },
     {
       "id": "pathetic-fallacy",
@@ -363,7 +384,10 @@
         "author": "Paul Verlaine",
         "work": "Romances sans paroles",
         "year": 1874
-      }
+      },
+      "aliases": [
+        "pathetic fallacy"
+      ]
     },
     {
       "id": "refrain",
@@ -389,7 +413,10 @@
         "author": "Anonyme",
         "work": "« À la claire fontaine » (chanson traditionnelle)",
         "year": null
-      }
+      },
+      "aliases": [
+        "chorus"
+      ]
     },
     {
       "id": "first-person-narrator",
@@ -415,7 +442,14 @@
         "work": "L'Étranger",
         "year": 1942,
         "rights": "short-quote"
-      }
+      },
+      "aliases": [
+        "first person",
+        "first person narrator",
+        "first-person narrator",
+        "narrator",
+        "unreliable narrator"
+      ]
     },
     {
       "id": "foreshadowing",
@@ -436,6 +470,9 @@
         "builds suspense and a sense of dread",
         "makes the ending feel inevitable, even fated",
         "rewards rereading"
+      ],
+      "aliases": [
+        "prolepsis"
       ]
     },
     {
@@ -457,6 +494,9 @@
         "creates tension as we wait for the truth to land",
         "makes innocent lines painful or chilling",
         "positions the audience as helpless witnesses"
+      ],
+      "aliases": [
+        "double énonciation"
       ]
     },
     {
@@ -478,6 +518,11 @@
         "invites the reader to share a critical, knowing view",
         "lets an author criticise society while seeming to agree with it",
         "creates humour and distance"
+      ],
+      "aliases": [
+        "ironie",
+        "irony",
+        "sarcasm"
       ]
     },
     {
@@ -503,7 +548,10 @@
         "author": "Pierre Corneille",
         "work": "Le Cid, I, 6 (stances de Rodrigue)",
         "year": 1637
-      }
+      },
+      "aliases": [
+        "monologue"
+      ]
     },
     {
       "id": "aside",
@@ -522,6 +570,9 @@
         "reveals the gap between what a character says publicly and thinks privately",
         "makes the audience a confidant",
         "creates comedy or dramatic irony"
+      ],
+      "aliases": [
+        "aparté"
       ]
     },
     {
@@ -547,7 +598,985 @@
         "author": "Pierre Corneille",
         "work": "Le Cid, II, 2",
         "year": 1637
-      }
+      },
+      "aliases": []
+    },
+    {
+      "id": "assonance",
+      "term": "Assonance",
+      "fr": "Assonance",
+      "family": "sound",
+      "genres": [
+        "poetry",
+        "song",
+        "prose"
+      ],
+      "definition": "Repetition of the same vowel sound in nearby words.",
+      "tell": "Repeated VOWEL sound (o / o, ee / ee), not letters. Consonants repeated at word starts are alliteration.",
+      "confusedWith": [
+        "alliteration",
+        "rhyme"
+      ],
+      "effects": [
+        "creates a musical, binding effect between words",
+        "long vowels slow the line down; short ones speed it up",
+        "can create a mournful, droning or soothing mood"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "sibilance",
+      "term": "Sibilance",
+      "fr": "Allitération en [s] (sifflante)",
+      "family": "sound",
+      "genres": [
+        "poetry",
+        "prose",
+        "song"
+      ],
+      "definition": "Repetition of hissing sounds: s, sh, z, soft c.",
+      "tell": "A kind of alliteration focused on s / sh / z sounds, anywhere in the words.",
+      "confusedWith": [
+        "alliteration"
+      ],
+      "effects": [
+        "can sound soft and soothing, or sinister like a snake",
+        "slows the line and draws attention to the words",
+        "can imitate a sound in the scene (wind, water, whispering)"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "onomatopoeia",
+      "term": "Onomatopoeia",
+      "fr": "Onomatopée",
+      "family": "sound",
+      "genres": [
+        "poetry",
+        "prose",
+        "song"
+      ],
+      "definition": "A word that imitates the sound it describes.",
+      "tell": "Say the word aloud: does it sound like the thing (buzz, crack, gargling)?",
+      "confusedWith": [
+        "alliteration"
+      ],
+      "effects": [
+        "makes the scene audible and immediate",
+        "pulls the reader into the physical experience",
+        "can make an image harsher or more vivid"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "rhyme",
+      "term": "Rhyme (end, internal, half)",
+      "fr": "Rime (suivie, croisée, embrassée ; rime interne)",
+      "family": "sound",
+      "genres": [
+        "poetry",
+        "song",
+        "drama"
+      ],
+      "definition": "Matching sounds at the end of words: at line ends (end rhyme), within a line (internal rhyme) or nearly matching (half or slant rhyme).",
+      "tell": "Look at the line endings, and inside lines. A near-match (love / move) is half rhyme.",
+      "confusedWith": [
+        "assonance"
+      ],
+      "effects": [
+        "links words and so links their meanings",
+        "a regular scheme gives order or a song-like quality",
+        "a broken or half rhyme can suggest unease or something not quite right"
+      ],
+      "aliases": [
+        "end rhyme",
+        "half rhyme",
+        "internal rhyme",
+        "rhyme scheme",
+        "slant rhyme"
+      ]
+    },
+    {
+      "id": "imagery",
+      "term": "Imagery",
+      "fr": "Images, champ sensoriel",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "Language that appeals to the senses: sight, sound, touch, smell, taste, movement.",
+      "tell": "Can you see, hear, feel or smell it? Name the sense: visual, auditory, tactile, olfactory, gustatory, kinaesthetic.",
+      "confusedWith": [
+        "metaphor",
+        "symbol"
+      ],
+      "effects": [
+        "makes the scene concrete and vivid",
+        "creates atmosphere and mood",
+        "puts the reader inside the speaker's experience"
+      ],
+      "aliases": [
+        "auditory imagery",
+        "sensory imagery",
+        "visual imagery"
+      ]
+    },
+    {
+      "id": "extended-metaphor",
+      "term": "Extended metaphor (conceit)",
+      "fr": "Métaphore filée",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "A metaphor developed over several lines or a whole passage. A conceit is a surprising, elaborate one.",
+      "tell": "The same comparison keeps going: several words belong to the same image (stage, player, struts, hour).",
+      "confusedWith": [
+        "metaphor",
+        "motif"
+      ],
+      "effects": [
+        "builds an argument through one sustained image",
+        "lets the writer explore an idea from several angles",
+        "a far-fetched conceit can show wit or intellectual daring"
+      ],
+      "aliases": [
+        "conceit"
+      ]
+    },
+    {
+      "id": "hyperbole",
+      "term": "Hyperbole",
+      "fr": "Hyperbole",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "Deliberate exaggeration.",
+      "tell": "Is it literally impossible or wildly overstated? Then it is meant for effect.",
+      "confusedWith": [
+        "understatement"
+      ],
+      "effects": [
+        "emphasises the strength of a feeling",
+        "can be comic, or show a character's excess",
+        "can reveal that a speaker is not to be trusted"
+      ],
+      "aliases": [
+        "exaggeration"
+      ]
+    },
+    {
+      "id": "understatement",
+      "term": "Understatement (litotes)",
+      "fr": "Litote, euphémisme",
+      "family": "imagery",
+      "genres": [
+        "prose",
+        "drama",
+        "poetry"
+      ],
+      "definition": "Deliberately presenting something as less important or intense than it is. Litotes does this with a negative: 'not bad'.",
+      "tell": "The words are too calm or too small for what is happening.",
+      "confusedWith": [
+        "hyperbole",
+        "verbal-irony"
+      ],
+      "effects": [
+        "creates irony or dry humour",
+        "can suggest shock, numbness or emotional restraint",
+        "makes the reader supply the missing intensity"
+      ],
+      "aliases": [
+        "litotes"
+      ]
+    },
+    {
+      "id": "paradox",
+      "term": "Paradox",
+      "fr": "Paradoxe",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "drama",
+        "prose"
+      ],
+      "definition": "A statement that seems to contradict itself but contains a truth.",
+      "tell": "A whole statement that seems impossible but makes sense on reflection. Two clashing words side by side is an oxymoron.",
+      "confusedWith": [
+        "oxymoron",
+        "antithesis"
+      ],
+      "effects": [
+        "makes the reader stop and think",
+        "captures complex truths about life, faith or love",
+        "can show a mind wrestling with contradiction"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "metonymy",
+      "term": "Metonymy",
+      "fr": "Métonymie",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama"
+      ],
+      "definition": "Something closely associated with a thing stands for it: 'the Crown' for the monarchy, 'palace-walls' for the rulers.",
+      "tell": "The word is linked to the thing (not a part of it). If it is a part standing for the whole, it is synecdoche.",
+      "confusedWith": [
+        "synecdoche",
+        "symbol"
+      ],
+      "effects": [
+        "condenses an idea into a concrete image",
+        "can make institutions feel impersonal or faceless",
+        "lets the writer criticise power indirectly"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "synecdoche",
+      "term": "Synecdoche",
+      "fr": "Synecdoque",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama"
+      ],
+      "definition": "A part stands for the whole ('all hands on deck') or the whole for a part.",
+      "tell": "A PART of the thing stands for all of it.",
+      "confusedWith": [
+        "metonymy"
+      ],
+      "effects": [
+        "reduces people to one feature, often to show how they are seen or treated",
+        "creates vivid focus on a detail",
+        "can dehumanise or, the opposite, intensify"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "allusion",
+      "term": "Allusion",
+      "fr": "Allusion",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "A reference to another text, myth, historical event, person or place.",
+      "tell": "A name, phrase or story from outside the text that the reader is expected to recognise.",
+      "confusedWith": [
+        "symbol"
+      ],
+      "effects": [
+        "brings the meaning of the other text into this one",
+        "can create irony by contrasting two contexts",
+        "assumes shared culture with the reader"
+      ],
+      "aliases": [
+        "biblical allusion",
+        "intertextuality",
+        "reference"
+      ]
+    },
+    {
+      "id": "juxtaposition",
+      "term": "Juxtaposition (contrast)",
+      "fr": "Juxtaposition, contraste",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "Placing two contrasting ideas, images or scenes side by side.",
+      "tell": "Two things next to each other that clash. Balanced grammar around the contrast makes it antithesis.",
+      "confusedWith": [
+        "antithesis",
+        "oxymoron"
+      ],
+      "effects": [
+        "highlights the difference between the two",
+        "can create shock or irony",
+        "forces the reader to compare"
+      ],
+      "aliases": [
+        "contrast"
+      ]
+    },
+    {
+      "id": "motif",
+      "term": "Motif",
+      "fr": "Motif, leitmotiv",
+      "family": "imagery",
+      "genres": [
+        "prose",
+        "drama",
+        "poetry",
+        "song"
+      ],
+      "definition": "An image, idea or word that recurs across a text.",
+      "tell": "It comes back several times. One appearance is a symbol or image; repetition across the work makes it a motif.",
+      "confusedWith": [
+        "symbol",
+        "refrain"
+      ],
+      "effects": [
+        "gives the work unity",
+        "its meaning can develop each time it returns",
+        "draws attention to a central theme"
+      ],
+      "aliases": [
+        "leitmotif"
+      ]
+    },
+    {
+      "id": "synaesthesia",
+      "term": "Synaesthesia",
+      "fr": "Synesthésie",
+      "family": "imagery",
+      "genres": [
+        "poetry",
+        "prose"
+      ],
+      "definition": "Mixing the senses: describing one sense in terms of another ('a loud colour').",
+      "tell": "Two senses in one image.",
+      "confusedWith": [
+        "imagery",
+        "metaphor"
+      ],
+      "effects": [
+        "creates strange, intense or dreamlike impressions",
+        "suggests overwhelming experience",
+        "links different kinds of perception"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "pun",
+      "term": "Pun (wordplay)",
+      "fr": "Jeu de mots, calembour, double sens",
+      "family": "imagery",
+      "genres": [
+        "drama",
+        "poetry",
+        "prose",
+        "song"
+      ],
+      "definition": "A play on a word with two meanings, or on two words that sound alike.",
+      "tell": "The word means two things at once, and both meanings work.",
+      "confusedWith": [
+        "verbal-irony"
+      ],
+      "effects": [
+        "creates wit or comedy",
+        "packs two ideas into one word",
+        "can carry hidden criticism"
+      ],
+      "aliases": [
+        "double entendre",
+        "double meaning",
+        "wordplay"
+      ]
+    },
+    {
+      "id": "epistrophe",
+      "term": "Epistrophe",
+      "fr": "Épiphore",
+      "family": "repetition",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "Repetition of the same word or phrase at the END of successive lines, clauses or sentences.",
+      "tell": "The repeated words are at the END. At the start, it is anaphora.",
+      "confusedWith": [
+        "anaphora",
+        "refrain"
+      ],
+      "effects": [
+        "creates emphasis and a sense of finality",
+        "drives home a key word",
+        "gives a speech-like, rhythmic quality"
+      ],
+      "aliases": [
+        "epiphora"
+      ]
+    },
+    {
+      "id": "repetition",
+      "term": "Repetition (epizeuxis)",
+      "fr": "Répétition",
+      "family": "repetition",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "A word or phrase repeated, often immediately ('To-morrow, and to-morrow').",
+      "tell": "The same word again and again. If at the start of lines, call it anaphora; at the end, epistrophe.",
+      "confusedWith": [
+        "anaphora",
+        "epistrophe"
+      ],
+      "effects": [
+        "insists on an idea",
+        "can suggest monotony, obsession or emotion",
+        "creates rhythm"
+      ],
+      "aliases": [
+        "epizeuxis"
+      ]
+    },
+    {
+      "id": "tricolon",
+      "term": "Tricolon (rule of three)",
+      "fr": "Rythme ternaire",
+      "family": "repetition",
+      "genres": [
+        "prose",
+        "drama",
+        "poetry",
+        "song"
+      ],
+      "definition": "A series of three parallel words, phrases or clauses.",
+      "tell": "Count to three: three items with similar structure.",
+      "confusedWith": [
+        "listing",
+        "anaphora"
+      ],
+      "effects": [
+        "sounds complete and memorable",
+        "builds to a climax on the third item",
+        "gives speeches authority"
+      ],
+      "aliases": [
+        "rule of three",
+        "triad"
+      ]
+    },
+    {
+      "id": "listing",
+      "term": "Listing (accumulation)",
+      "fr": "Énumération, accumulation",
+      "family": "repetition",
+      "genres": [
+        "prose",
+        "poetry",
+        "drama",
+        "song"
+      ],
+      "definition": "A series of items piled up one after another.",
+      "tell": "A list of more than three items, often with commas or 'and … and'.",
+      "confusedWith": [
+        "tricolon",
+        "anaphora"
+      ],
+      "effects": [
+        "creates a sense of excess or overwhelming detail",
+        "builds pace or tension",
+        "can make something seem endless"
+      ],
+      "aliases": [
+        "accumulation",
+        "asyndeton",
+        "polysyndeton"
+      ]
+    },
+    {
+      "id": "rhetorical-question",
+      "term": "Rhetorical question",
+      "fr": "Question rhétorique",
+      "family": "repetition",
+      "genres": [
+        "prose",
+        "drama",
+        "poetry",
+        "song"
+      ],
+      "definition": "A question asked for effect, not to get an answer.",
+      "tell": "The answer is obvious or not expected.",
+      "confusedWith": [
+        "direct-address"
+      ],
+      "effects": [
+        "engages the reader or audience",
+        "makes them think or agree",
+        "can express doubt, outrage or despair"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "direct-address",
+      "term": "Direct address (second person)",
+      "fr": "Interpellation du lecteur (adresse directe)",
+      "family": "repetition",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "The text speaks to 'you': the reader, the audience or a named listener.",
+      "tell": "'You' or a name, aimed at the reader or listener (not at something that cannot answer: that is apostrophe).",
+      "confusedWith": [
+        "apostrophe",
+        "rhetorical-question"
+      ],
+      "effects": [
+        "involves the reader personally",
+        "can accuse, persuade or confide",
+        "creates intimacy or confrontation"
+      ],
+      "aliases": [
+        "second person",
+        "second-person address"
+      ]
+    },
+    {
+      "id": "semantic-field",
+      "term": "Semantic field",
+      "fr": "Champ lexical",
+      "family": "repetition",
+      "genres": [
+        "poetry",
+        "prose",
+        "drama",
+        "song"
+      ],
+      "definition": "A group of words from the same area of meaning (war, religion, nature).",
+      "tell": "Several words that belong to one topic.",
+      "confusedWith": [
+        "motif",
+        "imagery"
+      ],
+      "effects": [
+        "creates an atmosphere or underlying theme",
+        "can import ideas from one area into another",
+        "reveals a speaker's preoccupations"
+      ],
+      "aliases": [
+        "lexical field"
+      ]
+    },
+    {
+      "id": "caesura",
+      "term": "Caesura",
+      "fr": "Césure",
+      "family": "form",
+      "genres": [
+        "poetry",
+        "drama"
+      ],
+      "definition": "A pause in the middle of a line of verse, usually marked by punctuation.",
+      "tell": "Punctuation (full stop, colon, dash) INSIDE the line.",
+      "confusedWith": [
+        "enjambment",
+        "end-stopped-line"
+      ],
+      "effects": [
+        "breaks the rhythm to create emphasis",
+        "can suggest hesitation, shock or exhaustion",
+        "isolates the words before or after the pause"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "end-stopped-line",
+      "term": "End-stopped line",
+      "fr": "Vers à pause finale (sans enjambement)",
+      "family": "form",
+      "genres": [
+        "poetry",
+        "drama"
+      ],
+      "definition": "A line of verse that ends with punctuation and a natural pause.",
+      "tell": "Punctuation at the line end and the sense is complete.",
+      "confusedWith": [
+        "enjambment",
+        "caesura"
+      ],
+      "effects": [
+        "gives a sense of control or finality",
+        "slows the pace",
+        "makes each line feel like a statement"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "volta",
+      "term": "Volta (turn)",
+      "fr": "Volta, chute, pointe",
+      "family": "form",
+      "genres": [
+        "poetry",
+        "song"
+      ],
+      "definition": "A turn in argument, tone or mood, especially in a sonnet (often line 9 or the final couplet).",
+      "tell": "Look for 'but', 'yet', a sudden change of pace or mood.",
+      "confusedWith": [
+        "juxtaposition"
+      ],
+      "effects": [
+        "creates surprise or a change of perspective",
+        "structures the argument of the poem",
+        "can mark a move from description to reflection"
+      ],
+      "aliases": [
+        "shift in tone",
+        "tonal shift",
+        "turn"
+      ]
+    },
+    {
+      "id": "iambic-pentameter",
+      "term": "Iambic pentameter",
+      "fr": "Pentamètre iambique (≈ décasyllabe)",
+      "family": "form",
+      "genres": [
+        "poetry",
+        "drama"
+      ],
+      "definition": "A line of ten syllables in five iambs (da-DUM × 5), the basic line of English verse.",
+      "tell": "Count 10 syllables, stress on every second one.",
+      "confusedWith": [
+        "blank-verse"
+      ],
+      "effects": [
+        "imitates the natural rhythm of English speech",
+        "a break in the pattern draws attention to a word",
+        "gives dignity to drama and poetry"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "blank-verse",
+      "term": "Blank verse",
+      "fr": "Vers blancs (pentamètres non rimés)",
+      "family": "form",
+      "genres": [
+        "drama",
+        "poetry"
+      ],
+      "definition": "Unrhymed iambic pentameter, used by Shakespeare and Milton.",
+      "tell": "Regular ten-syllable lines with no rhyme.",
+      "confusedWith": [
+        "iambic-pentameter",
+        "free-verse"
+      ],
+      "effects": [
+        "sounds elevated but close to speech",
+        "in Shakespeare, marks noble characters and serious feeling",
+        "a switch to prose or rhyme signals a change of status or mood"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "free-verse",
+      "term": "Free verse",
+      "fr": "Vers libre",
+      "family": "form",
+      "genres": [
+        "poetry"
+      ],
+      "definition": "Poetry without regular metre or rhyme.",
+      "tell": "No steady rhythm, no rhyme scheme, line breaks chosen freely.",
+      "confusedWith": [
+        "blank-verse"
+      ],
+      "effects": [
+        "feels natural and conversational",
+        "line breaks and layout carry the emphasis",
+        "can reflect freedom or fragmentation"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "sonnet",
+      "term": "Sonnet",
+      "fr": "Sonnet",
+      "family": "form",
+      "genres": [
+        "poetry"
+      ],
+      "definition": "A 14-line poem: Petrarchan (octave + sestet) or Shakespearean (three quatrains + a couplet).",
+      "tell": "Count 14 lines; check the rhyme scheme and where the turn comes.",
+      "confusedWith": [
+        "volta"
+      ],
+      "effects": [
+        "traditionally a form for love, so using it for other topics creates contrast",
+        "the strict form contains and shapes emotion",
+        "the final couplet can resolve or twist the argument"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "dramatic-monologue",
+      "term": "Dramatic monologue",
+      "fr": "Monologue dramatique (poème)",
+      "family": "form",
+      "genres": [
+        "poetry"
+      ],
+      "definition": "A poem in which one speaker, not the poet, talks to a silent listener and reveals their character.",
+      "tell": "A single 'I' who is clearly a character, speaking to someone in a specific situation.",
+      "confusedWith": [
+        "soliloquy",
+        "first-person-narrator"
+      ],
+      "effects": [
+        "lets the reader judge the speaker from what they unknowingly reveal",
+        "creates dramatic irony",
+        "gives voice to a perspective other than the poet's"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "free-indirect-discourse",
+      "term": "Free indirect discourse",
+      "fr": "Discours indirect libre",
+      "family": "narrative",
+      "genres": [
+        "prose"
+      ],
+      "definition": "Third-person narration that slips into a character's thoughts and way of speaking, without 'she thought'.",
+      "tell": "Third person, but the words sound like the character (their slang, exclamations, questions).",
+      "confusedWith": [
+        "stream-of-consciousness",
+        "first-person-narrator"
+      ],
+      "effects": [
+        "brings the reader close to a character while keeping some distance",
+        "allows irony: we hear the character's view and can judge it",
+        "blurs the line between narrator and character"
+      ],
+      "aliases": [
+        "free indirect speech",
+        "free indirect style"
+      ]
+    },
+    {
+      "id": "stream-of-consciousness",
+      "term": "Stream of consciousness (interior monologue)",
+      "fr": "Monologue intérieur, flux de conscience",
+      "family": "narrative",
+      "genres": [
+        "prose"
+      ],
+      "definition": "Narration that imitates the flow of a mind: associations, fragments, jumps.",
+      "tell": "Little punctuation or logic, thoughts jumping from one thing to another.",
+      "confusedWith": [
+        "free-indirect-discourse"
+      ],
+      "effects": [
+        "immerses the reader in a character's mind",
+        "reveals feelings the character does not state",
+        "can show confusion, trauma or excitement"
+      ],
+      "aliases": [
+        "interior monologue"
+      ]
+    },
+    {
+      "id": "omniscient-narrator",
+      "term": "Third-person omniscient narrator",
+      "fr": "Narrateur omniscient (focalisation zéro)",
+      "family": "narrative",
+      "genres": [
+        "prose"
+      ],
+      "definition": "An all-knowing narrator outside the story who can enter many characters' minds and comment.",
+      "tell": "'He / she / they', and the narrator knows things no single character could.",
+      "confusedWith": [
+        "free-indirect-discourse",
+        "first-person-narrator"
+      ],
+      "effects": [
+        "gives a wide view of society or events",
+        "allows narrator comment and irony",
+        "can create dramatic irony"
+      ],
+      "aliases": [
+        "omniscient narrator",
+        "third person narrator"
+      ]
+    },
+    {
+      "id": "flashback",
+      "term": "Flashback (analepsis)",
+      "fr": "Analepse, retour en arrière",
+      "family": "narrative",
+      "genres": [
+        "prose",
+        "drama"
+      ],
+      "definition": "A scene from an earlier time interrupting the present narrative.",
+      "tell": "The story jumps back in time.",
+      "confusedWith": [
+        "foreshadowing"
+      ],
+      "effects": [
+        "reveals backstory and motive",
+        "shows how the past haunts the present",
+        "creates contrast between then and now"
+      ],
+      "aliases": [
+        "analepsis"
+      ]
+    },
+    {
+      "id": "in-medias-res",
+      "term": "In medias res",
+      "fr": "In medias res",
+      "family": "narrative",
+      "genres": [
+        "prose",
+        "drama",
+        "poetry"
+      ],
+      "definition": "Starting in the middle of the action, without introduction.",
+      "tell": "The first lines throw the reader into events already happening.",
+      "confusedWith": [
+        "flashback"
+      ],
+      "effects": [
+        "grabs attention immediately",
+        "creates curiosity about what led here",
+        "makes the reader active in piecing the story together"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "stage-directions",
+      "term": "Stage directions",
+      "fr": "Didascalies",
+      "family": "drama",
+      "genres": [
+        "drama"
+      ],
+      "definition": "The playwright's instructions about action, setting, movement, tone or sound.",
+      "tell": "Text in brackets or italics that is not spoken.",
+      "confusedWith": [
+        "subtext"
+      ],
+      "effects": [
+        "shape how the audience sees a moment",
+        "can contradict or reveal what characters say",
+        "in modern drama, often carry key symbols"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "hamartia",
+      "term": "Tragic flaw (hamartia)",
+      "fr": "Faute tragique (hamartia), hybris",
+      "family": "drama",
+      "genres": [
+        "drama"
+      ],
+      "definition": "The flaw or error of a tragic hero that leads to their downfall.",
+      "tell": "A trait (ambition, pride, indecision) that drives the hero's fall.",
+      "confusedWith": [
+        "foil"
+      ],
+      "effects": [
+        "makes the downfall feel caused, not random",
+        "creates pity and fear (catharsis)",
+        "invites moral judgement"
+      ],
+      "aliases": [
+        "hubris",
+        "tragic flaw"
+      ]
+    },
+    {
+      "id": "foil",
+      "term": "Foil",
+      "fr": "Personnage repoussoir",
+      "family": "drama",
+      "genres": [
+        "drama",
+        "prose"
+      ],
+      "definition": "A character who contrasts with another, highlighting their qualities.",
+      "tell": "Two characters in similar situations who react very differently.",
+      "confusedWith": [
+        "juxtaposition"
+      ],
+      "effects": [
+        "throws the main character's traits into relief",
+        "guides the audience's judgement",
+        "shows alternative choices"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "metatheatre",
+      "term": "Metatheatre (play within a play)",
+      "fr": "Mise en abyme, théâtre dans le théâtre",
+      "family": "drama",
+      "genres": [
+        "drama",
+        "poetry"
+      ],
+      "definition": "Moments when a play draws attention to itself as theatre: a play within the play, talk of actors and stages, addressing the audience.",
+      "tell": "Theatre words (stage, player, act, audience) used inside the play, or a performance inside the performance.",
+      "confusedWith": [
+        "extended-metaphor"
+      ],
+      "effects": [
+        "makes the audience reflect on illusion and reality",
+        "can suggest that life itself is a performance",
+        "breaks or plays with the fourth wall"
+      ],
+      "aliases": [
+        "breaking the fourth wall",
+        "fourth wall",
+        "play within a play"
+      ]
+    },
+    {
+      "id": "subtext",
+      "term": "Subtext",
+      "fr": "Sous-entendu, non-dit",
+      "family": "drama",
+      "genres": [
+        "drama",
+        "prose"
+      ],
+      "definition": "What is meant but not said directly.",
+      "tell": "The words say one thing, the situation or pauses suggest another.",
+      "confusedWith": [
+        "dramatic-irony",
+        "verbal-irony"
+      ],
+      "effects": [
+        "creates tension between what is said and felt",
+        "involves the audience in reading between the lines",
+        "reveals relationships and power"
+      ],
+      "aliases": []
     }
   ]
 }

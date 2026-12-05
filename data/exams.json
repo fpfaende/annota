@@ -1,0 +1,334 @@
+{
+  "version": 1,
+  "timing": {
+    "paper1HL": "2 h 15 min for two analyses (about 67 minutes each)"
+  },
+  "passages": [
+    {
+      "id": "owen-dulce",
+      "title": "\"Dulce et Decorum est\"",
+      "author": "Wilfred Owen",
+      "dates": "1893–1918",
+      "work": "Poems (1920)",
+      "year": 1920,
+      "genre": "poetry",
+      "source": {
+        "label": "Project Gutenberg #1034",
+        "url": "https://www.gutenberg.org/ebooks/1034"
+      },
+      "contextId": "owen-dulce",
+      "question": "How does Owen use imagery and sound to challenge the idea that dying for one's country is glorious?",
+      "text": "Bent double, like old beggars under sacks,\nKnock-kneed, coughing like hags, we cursed through sludge,\nTill on the haunting flares we turned our backs,\nAnd towards our distant rest began to trudge.\nMen marched asleep. Many had lost their boots,\nBut limped on, blood-shod. All went lame, all blind;\nDrunk with fatigue; deaf even to the hoots\nOf gas-shells dropping softly behind.\n\nGas! GAS! Quick, boys!—An ecstasy of fumbling\nFitting the clumsy helmets just in time,\nBut someone still was yelling out and stumbling\nAnd flound'ring like a man in fire or lime.—\nDim through the misty panes and thick green light,\nAs under a green sea, I saw him drowning.\n\nIn all my dreams before my helpless sight\nHe plunges at me, guttering, choking, drowning.\n\nIf in some smothering dreams, you too could pace\nBehind the wagon that we flung him in,\nAnd watch the white eyes writhing in his face,\nHis hanging face, like a devil's sick of sin,\nIf you could hear, at every jolt, the blood\nCome gargling from the froth-corrupted lungs\nBitter as the cud\nOf vile, incurable sores on innocent tongues,—\nMy friend, you would not tell with such high zest\nTo children ardent for some desperate glory,\nThe old Lie: Dulce et decorum est\nPro patria mori.",
+      "points": [
+        {
+          "quote": "Bent double, like old beggars under sacks",
+          "devices": [
+            "simile",
+            "imagery"
+          ],
+          "explanation": "Young soldiers are compared to old beggars: the opening strips them of youth, strength and dignity.",
+          "link": "From the first line, Owen replaces the heroic image of the soldier with poverty and decay, so 'glory' is undermined before the gas attack starts."
+        },
+        {
+          "quote": "Men marched asleep.",
+          "devices": [
+            "caesura"
+          ],
+          "explanation": "The short sentence ends mid-line; the full stop forces a pause, like the men stopping in exhaustion.",
+          "link": "The broken rhythm makes the march feel endless and mechanical, the opposite of a proud military parade."
+        },
+        {
+          "quote": "blood-shod",
+          "devices": [
+            "metaphor"
+          ],
+          "explanation": "Blood has replaced their lost boots: the compound word fuses the body and the equipment.",
+          "link": "Wounds become ordinary clothing; suffering is normal, not exceptional or noble."
+        },
+        {
+          "quote": "Gas! GAS! Quick, boys!",
+          "devices": [
+            "volta",
+            "imagery"
+          ],
+          "explanation": "Exclamations and capitals suddenly break the slow, heavy rhythm of stanza 1.",
+          "link": "The shift from exhaustion to panic shows how death comes randomly, without any chance of heroic action."
+        },
+        {
+          "quote": "As under a green sea, I saw him drowning.",
+          "devices": [
+            "simile",
+            "imagery"
+          ],
+          "explanation": "The gas is a sea and the dying man is drowning: colour and movement make the scene dreamlike and horrifying.",
+          "link": "Death is slow and helpless, not a glorious sacrifice."
+        },
+        {
+          "quote": "guttering, choking, drowning",
+          "devices": [
+            "tricolon",
+            "onomatopoeia"
+          ],
+          "explanation": "Three present participles, with harsh 'g' and 'ch' sounds, imitate the man's gasping.",
+          "link": "The sound forces the reader to hear the death, making the horror physical and unavoidable."
+        },
+        {
+          "quote": "If in some smothering dreams, you too could pace",
+          "devices": [
+            "direct-address"
+          ],
+          "explanation": "Owen turns to 'you', the reader (originally a writer of patriotic verse).",
+          "link": "He accuses those at home who glorify war: the poem becomes an argument, not just a description."
+        },
+        {
+          "quote": "His hanging face, like a devil's sick of sin,",
+          "devices": [
+            "simile",
+            "paradox"
+          ],
+          "explanation": "Even a devil would be disgusted: the image pushes horror beyond human scale.",
+          "link": "War is presented as worse than hell, the opposite of the moral glory promised by propaganda."
+        },
+        {
+          "quote": "The old Lie: Dulce et decorum est\nPro patria mori.",
+          "devices": [
+            "allusion",
+            "verbal-irony"
+          ],
+          "explanation": "A famous line from the Roman poet Horace ('it is sweet and fitting to die for one's country') is called 'the old Lie'.",
+          "link": "The ending turns the patriotic quotation against itself: the title is revealed as bitter irony."
+        }
+      ]
+    },
+    {
+      "id": "ge-marshes",
+      "title": "Great Expectations, opening of Chapter 1",
+      "author": "Charles Dickens",
+      "dates": "1812–1870",
+      "work": "Great Expectations",
+      "year": 1861,
+      "genre": "prose",
+      "source": {
+        "label": "Project Gutenberg #1400",
+        "url": "https://www.gutenberg.org/ebooks/1400"
+      },
+      "contextId": null,
+      "question": "How does Dickens create a sense of the young Pip's vulnerability in this passage?",
+      "text": "Ours was the marsh country, down by the river, within, as the river wound, twenty miles of the sea. My first most vivid and broad impression of the identity of things seems to me to have been gained on a memorable raw afternoon towards evening. At such a time I found out for certain that this bleak place overgrown with nettles was the churchyard; and that Philip Pirrip, late of this parish, and also Georgiana wife of the above, were dead and buried; and that Alexander, Bartholomew, Abraham, Tobias, and Roger, infant children of the aforesaid, were also dead and buried; and that the dark flat wilderness beyond the churchyard, intersected with dikes and mounds and gates, with scattered cattle feeding on it, was the marshes; and that the low leaden line beyond was the river; and that the distant savage lair from which the wind was rushing was the sea; and that the small bundle of shivers growing afraid of it all and beginning to cry, was Pip.\n\n“Hold your noise!” cried a terrible voice, as a man started up from among the graves at the side of the church porch. “Keep still, you little devil, or I'll cut your throat!”",
+      "points": [
+        {
+          "quote": "raw afternoon towards evening",
+          "devices": [
+            "imagery",
+            "pathetic-fallacy"
+          ],
+          "explanation": "'raw' and the fading light create a cold, exposed atmosphere.",
+          "link": "The setting mirrors a child who is unprotected and about to be frightened."
+        },
+        {
+          "quote": "this bleak place overgrown with nettles was the churchyard",
+          "devices": [
+            "imagery",
+            "semantic-field"
+          ],
+          "explanation": "Bleakness, nettles and the churchyard build a field of neglect and death.",
+          "link": "Pip is a small child among graves: his first memory is of death, not of family warmth."
+        },
+        {
+          "quote": "Alexander, Bartholomew, Abraham, Tobias, and Roger, infant children of the aforesaid, were also dead and buried",
+          "devices": [
+            "listing"
+          ],
+          "explanation": "Five grand names of dead brothers are listed in the legal language of a gravestone ('the aforesaid').",
+          "link": "The long list makes Pip's loneliness overwhelming; the formal language contrasts with the tiny dead children."
+        },
+        {
+          "quote": "and that the dark flat wilderness beyond the churchyard",
+          "devices": [
+            "anaphora",
+            "listing"
+          ],
+          "explanation": "The repeated 'and that…' clauses imitate a child slowly understanding his world.",
+          "link": "The structure builds a growing sense of the vast, hostile landscape around him."
+        },
+        {
+          "quote": "the distant savage lair from which the wind was rushing was the sea",
+          "devices": [
+            "metaphor",
+            "personification"
+          ],
+          "explanation": "The sea is a 'savage lair', the den of a wild animal.",
+          "link": "Nature itself seems predatory, and Pip is its small prey."
+        },
+        {
+          "quote": "the small bundle of shivers growing afraid of it all and beginning to cry, was Pip",
+          "devices": [
+            "metaphor",
+            "first-person-narrator"
+          ],
+          "explanation": "The adult narrator describes his younger self from outside, as a 'bundle of shivers', and names himself only at the very end of the long sentence.",
+          "link": "The delay and the image reduce Pip to pure fear; the older narrator's distance adds gentle irony and pity."
+        },
+        {
+          "quote": "“Hold your noise!” cried a terrible voice",
+          "devices": [
+            "juxtaposition",
+            "in-medias-res"
+          ],
+          "explanation": "A violent voice suddenly breaks the long, slow sentence of reflection.",
+          "link": "The shock confirms Pip's vulnerability: the threat he feared becomes real."
+        }
+      ]
+    },
+    {
+      "id": "macbeth-tomorrow",
+      "title": "Macbeth, Act 5, Scene 5",
+      "author": "William Shakespeare",
+      "dates": "1564–1616",
+      "work": "Macbeth",
+      "year": 1606,
+      "genre": "drama",
+      "source": {
+        "label": "Project Gutenberg #1533",
+        "url": "https://www.gutenberg.org/ebooks/1533"
+      },
+      "contextId": null,
+      "question": "How does Shakespeare present Macbeth's state of mind after the death of his wife?",
+      "text": "[Re-enter Seyton.]\n\nMACBETH.\nWherefore was that cry?\n\nSEYTON.\nThe queen, my lord, is dead.\n\nMACBETH.\nShe should have died hereafter;\nThere would have been a time for such a word.—\nTo-morrow, and to-morrow, and to-morrow,\nCreeps in this petty pace from day to day,\nTo the last syllable of recorded time;\nAnd all our yesterdays have lighted fools\nThe way to dusty death. Out, out, brief candle!\nLife's but a walking shadow; a poor player,\nThat struts and frets his hour upon the stage,\nAnd then is heard no more: it is a tale\nTold by an idiot, full of sound and fury,\nSignifying nothing.",
+      "points": [
+        {
+          "quote": "She should have died hereafter;",
+          "devices": [
+            "understatement",
+            "subtext",
+            "caesura"
+          ],
+          "explanation": "Macbeth's reaction to his wife's death is flat and brief.",
+          "link": "The understatement suggests numbness: he has lost the capacity to feel."
+        },
+        {
+          "quote": "To-morrow, and to-morrow, and to-morrow,",
+          "devices": [
+            "repetition"
+          ],
+          "explanation": "The same word three times, slowed by commas.",
+          "link": "The repetition makes time feel endless and meaningless, mirroring his despair."
+        },
+        {
+          "quote": "Creeps in this petty pace from day to day,",
+          "devices": [
+            "alliteration",
+            "personification"
+          ],
+          "explanation": "Plosive 'p' sounds; time 'creeps' like a weary creature.",
+          "link": "Time becomes slow and trivial ('petty'): life has lost its purpose for him."
+        },
+        {
+          "quote": "Out, out, brief candle!",
+          "devices": [
+            "apostrophe",
+            "metaphor"
+          ],
+          "explanation": "He addresses life as a candle that can be blown out.",
+          "link": "Life is fragile and short; perhaps he also thinks of Lady Macbeth's candle while sleepwalking."
+        },
+        {
+          "quote": "Life's but a walking shadow; a poor player,\nThat struts and frets his hour upon the stage,",
+          "devices": [
+            "extended-metaphor",
+            "metatheatre"
+          ],
+          "explanation": "Life is an actor on stage for one short hour: an image an actor speaks on a real stage.",
+          "link": "Macbeth sees his ambition as a meaningless performance; the audience is reminded that he too is only a player."
+        },
+        {
+          "quote": "a tale\nTold by an idiot, full of sound and fury,\nSignifying nothing.",
+          "devices": [
+            "metaphor",
+            "end-stopped-line"
+          ],
+          "explanation": "Life is a story told by a fool: noisy but meaningless. The short final line falls flat.",
+          "link": "The speech ends in nihilism: the man who killed for power concludes that nothing means anything."
+        }
+      ]
+    },
+    {
+      "id": "blake-london",
+      "title": "\"London\" (Songs of Experience)",
+      "author": "William Blake",
+      "dates": "1757–1827",
+      "work": "Songs of Innocence and of Experience",
+      "year": 1794,
+      "genre": "poetry",
+      "source": {
+        "label": "Project Gutenberg #1934",
+        "url": "https://www.gutenberg.org/ebooks/1934"
+      },
+      "contextId": null,
+      "question": "How does Blake present the city as a place of suffering and oppression?",
+      "text": "I wander through each chartered street,\nNear where the chartered Thames does flow,\nA mark in every face I meet,\nMarks of weakness, marks of woe.\n\nIn every cry of every man,\nIn every infant's cry of fear,\nIn every voice, in every ban,\nThe mind-forged manacles I hear:\n\nHow the chimney-sweeper's cry\nEvery blackening church appals,\nAnd the hapless soldier's sigh\nRuns in blood down palace-walls.\n\nBut most, through midnight streets I hear\nHow the youthful harlot's curse\nBlasts the new-born infant's tear,\nAnd blights with plagues the marriage hearse.",
+      "points": [
+        {
+          "quote": "chartered street",
+          "devices": [
+            "repetition",
+            "pun"
+          ],
+          "explanation": "'chartered' means mapped, owned and controlled by law or commerce; it is repeated for the Thames.",
+          "link": "Even the streets and the river are owned: nothing in the city is free."
+        },
+        {
+          "quote": "Marks of weakness, marks of woe.",
+          "devices": [
+            "alliteration",
+            "repetition"
+          ],
+          "explanation": "The 'w' and 'm' sounds and the repeated 'marks' sound like a heavy refrain.",
+          "link": "Suffering is written on every face; the speaker cannot escape seeing it."
+        },
+        {
+          "quote": "In every cry of every man,",
+          "devices": [
+            "anaphora"
+          ],
+          "explanation": "'In every' starts three lines.",
+          "link": "The accumulation makes suffering universal: everyone, from adult to baby."
+        },
+        {
+          "quote": "The mind-forged manacles I hear:",
+          "devices": [
+            "metaphor"
+          ],
+          "explanation": "The chains are made by minds: ideas, laws and religion.",
+          "link": "Oppression is not only physical; people are trapped by the ideas they accept."
+        },
+        {
+          "quote": "Every blackening church appals,",
+          "devices": [
+            "pun",
+            "metonymy"
+          ],
+          "explanation": "The church is blackened by soot and by guilt; 'appals' means horrifies and suggests a funeral 'pall'.",
+          "link": "Blake accuses the Church of ignoring the chimney-sweeps it should protect."
+        },
+        {
+          "quote": "Runs in blood down palace-walls.",
+          "devices": [
+            "metonymy",
+            "synaesthesia"
+          ],
+          "explanation": "The soldier's sigh, a sound, becomes blood on the palace: the palace stands for the monarchy.",
+          "link": "The rulers are stained by the deaths of the soldiers they send to war."
+        },
+        {
+          "quote": "the marriage hearse",
+          "devices": [
+            "oxymoron"
+          ],
+          "explanation": "Marriage (beginning, joy) and hearse (death) are fused.",
+          "link": "Even love and family are poisoned by the city's corruption."
+        }
+      ]
+    }
+  ]
+}

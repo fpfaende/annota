@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "note": "Every statement here comes from the listed sources. Short, simple explanations to catch allusions while reading.",
+  "entries": [
+    {
+      "id": "sizwe-banzi",
+      "work": "Sizwe Banzi Is Dead",
+      "author": "Athol Fugard, John Kani and Winston Ntshona",
+      "year": 1972,
+      "genre": "drama",
+      "rights": "Under copyright: no extracts reproduced here.",
+      "summary": "A play created by Fugard with the two actors who first performed it. A man from King William's Town, Sizwe Banzi, cannot get permission to stay and work in Port Elizabeth. When he and his friend Buntu find a dead man, Robert Zwelinzima, whose identity book is in order, Sizwe takes the dead man's name and identity. The play opens and closes in Styles' photography studio in New Brighton.",
+      "sections": [
+        { "heading": "Apartheid", "text": "Apartheid means 'separateness' in Afrikaans. From 1948 to 1994 the National Party government enforced racial segregation by law. Black, Coloured and Asian South Africans could not vote and could not own land in most of the country.", "sources": ["court", "wiki"] },
+        { "heading": "The pass laws and the passbook ('dompas')", "text": "From 1952, every black South African over 16 had to carry a pass book, nicknamed the 'dompas'. It held a photograph, fingerprints, the employer's details and official permissions (stamps). Without a pass 'in order', a person could be arrested and sent back to a rural area. More than ten million people were arrested for pass offences between 1948 and 1973. Sizwe's whole problem is a missing stamp: this is why changing the photo in the book changes his life.", "sources": ["court", "wiki"] },
+        { "heading": "Homelands: King William's Town and the Ciskei", "text": "The government declared some rural areas 'homelands' for each African group. The Ciskei was made a homeland for Xhosa people; it was poor, and its 'self-government' meant little. Sizwe comes from King William's Town, in this area, and left his wife and children there to look for work.", "sources": ["court"] },
+        { "heading": "Port Elizabeth, New Brighton and the Ford factory", "text": "New Brighton is the oldest township outside Port Elizabeth, built near the industrial area that needed its workers. In the 1970s Ford, General Motors, Chrysler and Toyota had car factories there. Styles' story about the day the bosses visit the Ford plant comes from John Kani's own work at Ford.", "sources": ["court", "wiki"] },
+        { "heading": "Mines and migrant labour", "text": "Black miners got the most dangerous jobs for far lower pay than white workers, and lived in fenced, guarded barracks without their families. That is why Sizwe refuses Buntu's suggestion of mine work.", "sources": ["court"] },
+        { "heading": "How the play was made", "text": "Fugard founded the Serpent Players, an interracial theatre group working under apartheid's restrictions. John Kani joined in 1965 and brought Winston Ntshona in 1971. The three created the play together. It opened on 8 October 1972 at the Space Theatre in Cape Town, then played in London (1973) and on Broadway (1974). Kani and Ntshona won the 1975 Tony Award for Best Actor. Fugard had worked as a clerk in a Native Commissioner's Court, where he saw people sentenced under pass laws.", "sources": ["court", "wiki"] }
+      ],
+      "glossary": [
+        { "term": "Reference book / passbook / dompas", "meaning": "The identity document black South Africans had to carry at all times; the 'Book of Life' in the play.", "sources": ["court"] },
+        { "term": "Stamp, permit 'in order'", "meaning": "Official permission written into the book that allowed a person to stay or look for work in a town. Robert Zwelinzima's book has a work-seeker's permit; Sizwe's does not.", "sources": ["wiki"] },
+        { "term": "Tsotsi", "meaning": "A young urban gangster or criminal.", "sources": ["court"] },
+        { "term": "Blourokkie (next time)", "meaning": "Afrikaans for 'blue dress': a threat that next time it will be prison, from the colour of prison clothes.", "sources": ["court"] },
+        { "term": "Sizwe Banzi", "meaning": "'Sizwe' means 'the nation' and 'banzi' means 'large' or 'broad': the name suggests he stands for a whole people.", "sources": ["court"] },
+        { "term": "Sharpeville (1960)", "meaning": "A protest against the pass laws where police killed 69 people. Burning passbooks became a form of protest.", "sources": ["court"] }
+      ],
+      "related": [
+        { "title": "The Island (Fugard, Kani, Ntshona, 1973)", "why": "Created by the same three men in the same way; two prisoners on Robben Island stage Antigone. Often performed with Sizwe Banzi.", "sources": ["wiki"] }
+      ],
+      "sourcesList": {
+        "court": { "label": "Court Theatre, play guide for Sizwe Banzi Is Dead (PDF)", "url": "https://www.courttheatre.org/wp-content/uploads/2017/06/PG_SizweBanziIsDead.pdf" },
+        "wiki": { "label": "Wikipedia, 'Sizwe Banzi Is Dead'", "url": "https://en.wikipedia.org/wiki/Sizwe_Banzi_Is_Dead" }
+      }
+    },
+    {
+      "id": "owen-dulce",
+      "work": "Dulce et Decorum est",
+      "author": "Wilfred Owen",
+      "year": 1920,
+      "genre": "poetry",
+      "rights": "Public domain.",
+      "summary": "A First World War poem about a gas attack, published after Owen's death. It ends by calling a famous patriotic Latin line 'the old Lie'.",
+      "sections": [
+        { "heading": "The poet", "text": "Wilfred Owen was born in 1893. He served as an officer with the Manchester Regiment in France from December 1916, was sent home in June 1917, and returned to the front in 1918. He won the Military Cross and was killed on 4 November 1918 while trying to get his men across the Sambre Canal. His poems were published after his death, with an introduction by his friend Siegfried Sassoon.", "sources": ["pg1034"] },
+        { "heading": "Gas attacks", "text": "Stanza 2 describes a gas attack: the men fumble to fit their 'clumsy helmets' in time. The Gutenberg editor notes that the line 'Dim through the misty panes…' describes what it is like to look out through a gas mask.", "sources": ["pg1034"] }
+      ],
+      "glossary": [
+        { "term": "Dulce et decorum est pro patria mori", "meaning": "A line from the Roman poet Horace: roughly 'it is sweet and proper to die for your country'.", "sources": ["pg1034"] },
+        { "term": "My friend (the addressee)", "meaning": "The poem was first meant for a writer of patriotic war poems for children.", "sources": ["pg1034"] },
+        { "term": "Blighty", "meaning": "Soldiers' slang for England, or a wound bad enough to be sent home (used in other Owen poems).", "sources": ["pg1034"] }
+      ],
+      "related": [
+        { "title": "Siegfried Sassoon's war poems", "why": "Owen's friend, who wrote the introduction to his poems; both attack the gap between the home front and the trenches.", "sources": ["pg1034"] }
+      ],
+      "sourcesList": {
+        "pg1034": { "label": "Project Gutenberg #1034, Wilfred Owen, Poems (introduction and transcriber's notes)", "url": "https://www.gutenberg.org/ebooks/1034" }
+      }
+    }
+  ]
+}

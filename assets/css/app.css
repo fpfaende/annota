@@ -103,3 +103,53 @@ table.prog td, table.prog th { vertical-align: middle; }
 
 ul.actions { flex-wrap: wrap; }
 @media screen and (max-width: 480px) { ul.actions li { width: 100%; } ul.actions li .button { width: 100%; } }
+
+/* Typed answers */
+.typed input { max-width: 28em; }
+.chips.big li { font-size: 0.9em; color: #3d4449; padding: 0.2em 0.8em; }
+.chips.big a { border: 0; margin-left: 0.3em; }
+
+/* Exam practice */
+.question-box { border: 2px solid var(--accent); border-radius: 6px; padding: 1em 1.3em; margin: 0 0 1.5em 0; color: #3d4449; font-family: "Roboto Slab", serif; font-size: 1.1em; }
+.question-box span { display: block; font-family: "Open Sans", sans-serif; font-size: 0.7em; color: var(--accent); font-weight: 600; margin-bottom: 0.2em; }
+.steps { display: flex; flex-wrap: wrap; gap: 0.5em; margin-bottom: 0.8em; }
+.steps .button { height: auto; line-height: 2.6; }
+#step-help { margin-bottom: 1em; }
+.ann-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.5em; position: relative; margin-bottom: 1.5em; }
+.ann-text { white-space: pre-wrap; font-style: normal; cursor: text; margin: 0; user-select: text; -webkit-user-select: text; }
+.ann-margin { position: relative; min-height: 6em; }
+@media screen and (min-width: 981px) { .ann-margin .ann-card { position: absolute; left: 0; right: 0; } }
+@media screen and (max-width: 980px) { .ann-layout { grid-template-columns: minmax(0, 1fr); } }
+.ann-card { background: #fff; border: 1px solid var(--line); border-left: 4px solid #ccc; border-radius: 6px; padding: 0.6em 0.8em; font-size: 0.85em; box-shadow: 0 2px 6px rgba(0,0,0,0.05); margin-bottom: 0.6em; transition: box-shadow .2s; }
+.ann-card.flash { box-shadow: 0 0 0 3px var(--hl-strong); }
+.ann-card label { font-size: 0.85em; margin: 0.4em 0 0.2em 0; }
+.ann-card input, .ann-card textarea { font-size: 0.95em; }
+.ann-card input[type=text] { height: 2.4em; }
+.ann-q { font-family: "Roboto Slab", serif; color: #3d4449; font-style: italic; }
+.ann-dev { font-weight: 600; margin-top: 0.2em; }
+.ann-note, .ann-link { margin-top: 0.2em; }
+.ann-tools { margin-top: 0.4em; font-size: 0.9em; }
+.ann-tools .button { height: auto; line-height: 2.4; padding: 0 1.2em; }
+.ann-form { border-left-color: var(--accent); z-index: 2; }
+span.ann { border-radius: 2px; cursor: pointer; }
+span.ann.c0, .ann-card.c0 { background-color: rgba(255, 227, 110, 0.55); } .ann-card.c0 { background: #fff; border-left-color: #f0c419; }
+span.ann.c1 { background-color: rgba(140, 200, 255, 0.45); } .ann-card.c1 { border-left-color: #5aa9e6; }
+span.ann.c2 { background-color: rgba(160, 230, 170, 0.5); } .ann-card.c2 { border-left-color: #4caf50; }
+span.ann.c3 { background-color: rgba(255, 170, 200, 0.45); } .ann-card.c3 { border-left-color: #e57399; }
+span.ann.c4 { background-color: rgba(200, 180, 255, 0.45); } .ann-card.c4 { border-left-color: #9575cd; }
+span.ann.pending { background-color: rgba(245, 106, 106, 0.25); }
+span.hint { border-bottom: 2px dotted var(--accent); }
+span.model { border-bottom: 2px solid var(--accent); }
+.model-points li { margin-bottom: 0.9em; }
+.model-points li.hit .small { color: var(--ok); }
+.model-points li.part .small { color: #9a6b00; }
+.model-points li.miss .small { color: var(--bad); }
+.timer-bar { position: sticky; top: 0; z-index: 5; background: #fff; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6em; padding: 0.6em 0; border-bottom: 1px solid var(--line); margin-bottom: 1em; }
+.timer-bar #clock { font-family: "Roboto Slab", serif; font-size: 1.6em; color: #3d4449; min-width: 4.5em; }
+.timer-bar #clock.low { color: var(--bad); }
+.timer-bar select { width: auto; }
+.timer-bar .button { height: auto; line-height: 2.6; }
+#essay { font-size: 1.05em; line-height: 1.7; }
+.ai-text { background: #fbfaf6; padding: 1em 1.2em; border-radius: 6px; }
+a.ref { border: 0; font-size: 0.8em; vertical-align: super; margin-left: 0.1em; }
+.x-src li { margin-bottom: 0.6em; }

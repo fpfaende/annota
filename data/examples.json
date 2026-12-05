@@ -14,15 +14,16 @@
         {
           "id": "metaphor",
           "quote": "All the world's a stage",
-          "note": "Life becomes theatre: people are 'players' with 'exits and entrances', so birth and death look like scripted roles. The metaphor is extended over the whole speech."
+          "note": "Life becomes theatre: people are 'players' with 'exits and entrances', so birth and death look like scripted roles. The metaphor is extended over the whole speech.",
+          "why": "Jaques says the world IS a stage, with no 'like' or 'as': life is not compared to theatre, it is declared to be theatre."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=As+You+Like+It+Shakespeare"
+        "label": "Project Gutenberg #1523",
+        "url": "https://www.gutenberg.org/ebooks/1523"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "hope-feathers",
@@ -37,20 +38,22 @@
         {
           "id": "metaphor",
           "quote": "\"Hope\" is the thing with feathers",
-          "note": "Hope becomes a small bird living inside us: fragile, but always singing. Calling it a 'thing' keeps it modest and strange."
+          "note": "Hope becomes a small bird living inside us: fragile, but always singing. Calling it a 'thing' keeps it modest and strange.",
+          "why": "Hope, an abstract feeling, is called 'the thing with feathers' directly: no comparison word, so it is a metaphor (the bird is never named, only implied)."
         },
         {
           "id": "personification",
           "quote": "sings the tune without the words",
-          "note": "The bird-hope sings without words: hope works below language, instinctively."
+          "note": "The bird-hope sings without words: hope works below language, instinctively.",
+          "why": "Singing a tune is a human, deliberate act; the bird-hope is given it, so the abstract idea behaves like a person."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Dickinson+poems"
+        "label": "Project Gutenberg #12242",
+        "url": "https://www.gutenberg.org/ebooks/12242"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "red-rose",
@@ -59,54 +62,58 @@
       "work": "A Red, Red Rose",
       "locator": "stanza 1",
       "year": 1794,
-      "text": "O my Luve is like a red, red rose\nThat's newly sprung in June;\nO my Luve is like the melodie\nThat's sweetly play'd in tune.",
+      "text": "O my Luve's like a red, red rose,\nThat's newly sprung in June:\nO my Luve's like the melodie,\nThat's sweetly play'd in tune.",
       "context": "A love song Burns reworked from Scottish folk material, written to be sung.",
       "devices": [
         {
           "id": "simile",
-          "quote": "my Luve is like a red, red rose",
-          "note": "Love is compared to a fresh June rose: beautiful, vivid, but also brief, like a flower in season."
+          "quote": "my Luve's like a red, red rose",
+          "note": "Love is compared to a fresh June rose: beautiful, vivid, but also brief, like a flower in season.",
+          "why": "'like' openly sets love beside a rose: two separate things joined by a comparison word."
         },
         {
           "id": "anaphora",
-          "quote": "O my Luve is like",
-          "note": "The repeated opening line gives the song its singable, balanced shape."
+          "quote": "O my Luve's like",
+          "note": "The repeated opening line gives the song its singable, balanced shape.",
+          "why": "The same words 'O my Luve's like' open line 1 and line 3: repetition at the START of lines."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Burns+poems+songs"
+        "label": "Project Gutenberg #1279",
+        "url": "https://www.gutenberg.org/ebooks/1279"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "daffodils",
       "genre": "poetry",
       "author": "wordsworth",
       "work": "I Wandered Lonely as a Cloud",
-      "locator": "stanza 1",
-      "year": 1807,
-      "text": "I wandered lonely as a cloud\nThat floats on high o'er vales and hills,\nWhen all at once I saw a crowd,\nA host, of golden daffodils;\nBeside the lake, beneath the trees,\nFluttering and dancing in the breeze.",
+      "locator": "stanza 1 (revised 1815 text; first published 1807)",
+      "year": 1815,
+      "text": "I wander'd lonely as a cloud\nThat floats on high o'er vales and hills,\nWhen all at once I saw a crowd,\nA host, of golden daffodils;\nBeside the lake, beneath the trees,\nFluttering and dancing in the breeze.",
       "context": "Based on a walk with his sister Dorothy in the Lake District in 1802.",
       "devices": [
         {
           "id": "simile",
           "quote": "lonely as a cloud",
-          "note": "The speaker is detached and drifting, like a cloud: solitary but also part of nature."
+          "note": "The speaker is detached and drifting, like a cloud: solitary but also part of nature.",
+          "why": "'as a cloud' compares the speaker to a cloud using 'as'."
         },
         {
           "id": "personification",
           "quote": "Fluttering and dancing in the breeze",
-          "note": "The flowers 'dance' like a joyful 'crowd', so nature offers the company the lonely speaker lacks."
+          "note": "The flowers 'dance' like a joyful 'crowd', so nature offers the company the lonely speaker lacks.",
+          "why": "Flowers cannot dance; 'dancing' is a human action given to them."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Wordsworth+poems+1807"
+        "label": "Project Gutenberg #50994",
+        "url": "https://www.gutenberg.org/ebooks/50994"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "stop-for-death",
@@ -121,15 +128,16 @@
         {
           "id": "personification",
           "quote": "He kindly stopped for me",
-          "note": "Death is a polite gentleman caller, not a terror. The calm courtesy makes dying seem gentle, and slightly unsettling."
+          "note": "Death is a polite gentleman caller, not a terror. The calm courtesy makes dying seem gentle, and slightly unsettling.",
+          "why": "Death becomes 'He', a gentleman who 'kindly stopped': a pronoun and a polite human action turn an abstract force into a person."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Dickinson+poems"
+        "label": "Project Gutenberg #12242",
+        "url": "https://www.gutenberg.org/ebooks/12242"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "death-be-not-proud",
@@ -144,20 +152,23 @@
         {
           "id": "apostrophe",
           "quote": "Death, be not proud",
-          "note": "Addressing Death directly, like an arrogant rival, lets the speaker defy and belittle it."
+          "note": "Addressing Death directly, like an arrogant rival, lets the speaker defy and belittle it.",
+          "why": "The speaker addresses Death directly ('thee', 'thou'), though Death cannot answer: that is apostrophe."
         },
         {
           "id": "enjambment",
           "quote": "called thee\nMighty",
-          "note": "'Mighty' is pushed to the start of line 2, weighted, then immediately denied: 'thou art not so'."
+          "note": "'Mighty' is pushed to the start of line 2, weighted, then immediately denied: 'thou art not so'.",
+          "why": "The sentence runs from 'called thee' over the line end to 'Mighty' with no punctuation at the break."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Donne+poems"
+        "label": "Project Gutenberg #48688",
+        "url": "https://www.gutenberg.org/ebooks/48688"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true,
+      "spelling": "modernised from the 1633 text"
     },
     {
       "id": "mariner",
@@ -172,20 +183,22 @@
         {
           "id": "alliteration",
           "quote": "The furrow followed free",
-          "note": "The soft, repeated f sounds imitate the easy rush of the ship before it stops dead."
+          "note": "The soft, repeated f sounds imitate the easy rush of the ship before it stops dead.",
+          "why": "Three stressed words in a row begin with the same f sound: furrow, followed, free."
         },
         {
           "id": "enjambment",
           "quote": "ever burst\nInto that silent sea",
-          "note": "The line 'bursts' over the line break into the silence: the form performs the meaning."
+          "note": "The line 'bursts' over the line break into the silence: the form performs the meaning.",
+          "why": "'burst' ends the line but the phrase only completes with 'Into that silent sea' on the next line."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Rime+of+the+Ancient+Mariner"
+        "label": "Project Gutenberg #151",
+        "url": "https://www.gutenberg.org/ebooks/151"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "endymion",
@@ -200,15 +213,16 @@
         {
           "id": "enjambment",
           "quote": "it will never\nPass into nothingness",
-          "note": "'never' hangs at the line end, then the sentence carries on: beauty literally does not stop at the boundary."
+          "note": "'never' hangs at the line end, then the sentence carries on: beauty literally does not stop at the boundary.",
+          "why": "'it will never' has no punctuation and needs the next line, 'Pass into nothingness', to make sense."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Keats+Endymion"
+        "label": "Project Gutenberg #24280",
+        "url": "https://www.gutenberg.org/ebooks/24280"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "london",
@@ -217,31 +231,34 @@
       "work": "London (Songs of Experience)",
       "locator": "stanza 2",
       "year": 1794,
-      "text": "In every cry of every Man,\nIn every Infants cry of fear,\nIn every voice: in every ban,\nThe mind-forg'd manacles I hear",
+      "text": "In every cry of every man,\nIn every infant's cry of fear,\nIn every voice, in every ban,\nThe mind-forged manacles I hear:",
       "context": "The speaker walks through industrial London and hears suffering everywhere.",
       "devices": [
         {
           "id": "anaphora",
           "quote": "In every",
-          "note": "The hammering 'In every' makes the misery total and inescapable, like the city itself."
+          "note": "The hammering 'In every' makes the misery total and inescapable, like the city itself.",
+          "why": "Three lines in a row start with 'In every': repetition at the beginning of lines."
         },
         {
           "id": "alliteration",
-          "quote": "mind-forg'd manacles",
-          "note": "The heavy m sounds clamp the phrase together, like the chains it describes."
+          "quote": "mind-forged manacles",
+          "note": "The heavy m sounds clamp the phrase together, like the chains it describes.",
+          "why": "'mind-forged manacles' repeats the m sound at the start of the two key words."
         },
         {
           "id": "metaphor",
-          "quote": "mind-forg'd manacles",
-          "note": "People are chained by ideas (religion, law, habit) that they made themselves."
+          "quote": "mind-forged manacles",
+          "note": "People are chained by ideas (religion, law, habit) that they made themselves.",
+          "why": "There are no real chains: the 'manacles' are ideas and rules. The mind is said to forge them, with no 'like'."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Songs+of+Innocence+and+of+Experience"
+        "label": "Project Gutenberg #1934",
+        "url": "https://www.gutenberg.org/ebooks/1934"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "two-cities",
@@ -256,20 +273,22 @@
         {
           "id": "anaphora",
           "quote": "it was the",
-          "note": "The repeated 'it was the' sounds like a sermon or a history lesson, and builds an endless list."
+          "note": "The repeated 'it was the' sounds like a sermon or a history lesson, and builds an endless list.",
+          "why": "Every clause starts with 'it was the': repetition at the START of successive clauses."
         },
         {
           "id": "antithesis",
           "quote": "the best of times, it was the worst of times",
-          "note": "Each pair cancels out: the age is defined by extremes, preparing a novel of two cities and divided loyalties."
+          "note": "Each pair cancels out: the age is defined by extremes, preparing a novel of two cities and divided loyalties.",
+          "why": "Opposites (best / worst) sit in two halves with exactly the same grammar: that balance is what makes it antithesis rather than simple contrast."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
+        "label": "Project Gutenberg #98",
         "url": "https://www.gutenberg.org/ebooks/98"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "sick-rose",
@@ -284,20 +303,22 @@
         {
           "id": "symbol",
           "quote": "O Rose thou art sick",
-          "note": "The rose is a real flower but suggests love, beauty or innocence corrupted by something hidden (the worm)."
+          "note": "The rose is a real flower but suggests love, beauty or innocence corrupted by something hidden (the worm).",
+          "why": "The rose is a real flower in the poem, but its sickness by a secret 'worm' points to something larger (corrupted love or innocence)."
         },
         {
           "id": "apostrophe",
           "quote": "O Rose",
-          "note": "The speaker addresses the flower directly, as if warning a person."
+          "note": "The speaker addresses the flower directly, as if warning a person.",
+          "why": "'O Rose thou art sick' speaks directly to a flower that cannot answer."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Songs+of+Innocence+and+of+Experience"
+        "label": "Project Gutenberg #1934",
+        "url": "https://www.gutenberg.org/ebooks/1934"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "rj-oxymoron",
@@ -312,20 +333,22 @@
         {
           "id": "oxymoron",
           "quote": "Feather of lead, bright smoke, cold fire, sick health",
-          "note": "The pile-up of contradictions shows Romeo's confusion, and perhaps that his love for Rosaline is more pose than feeling."
+          "note": "The pile-up of contradictions shows Romeo's confusion, and perhaps that his love for Rosaline is more pose than feeling.",
+          "why": "Each pair puts two contradictory words side by side in one phrase: a feather is light, lead is heavy; fire is hot, cold is cold."
         },
         {
           "id": "anaphora",
           "quote": "O brawling love, O loving hate",
-          "note": "The repeated 'O' gives the speech a melodramatic, sighing rhythm."
+          "note": "The repeated 'O' gives the speech a melodramatic, sighing rhythm.",
+          "why": "'O' opens each phrase in the series: repetition at the start."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
+        "label": "Project Gutenberg #1513",
         "url": "https://www.gutenberg.org/ebooks/1513"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "great-expectations-weather",
@@ -334,18 +357,19 @@
       "work": "Great Expectations",
       "locator": "Chapter 39",
       "year": 1861,
-      "verified": false,
+      "verified": true,
       "text": "It was wretched weather; stormy and wet, stormy and wet; and mud, mud, mud, deep in all the streets.",
       "context": "Pip, now a gentleman in London, is alone on the night his secret benefactor, the convict Magwitch, returns.",
       "devices": [
         {
           "id": "pathetic-fallacy",
           "quote": "It was wretched weather; stormy and wet",
-          "note": "The storm prepares the crisis: the weather turns violent just before Pip's comfortable illusions are destroyed."
+          "note": "The storm prepares the crisis: the weather turns violent just before Pip's comfortable illusions are destroyed.",
+          "why": "The violent, wet weather matches the emotional storm about to break over Pip."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
+        "label": "Project Gutenberg #1400",
         "url": "https://www.gutenberg.org/ebooks/1400"
       },
       "rights": "public-domain"
@@ -363,15 +387,16 @@
         {
           "id": "verbal-irony",
           "quote": "It is a truth universally acknowledged",
-          "note": "The grand tone pretends to state a law of nature, but the real 'truth' is the reverse: families with daughters want a rich husband."
+          "note": "The grand tone pretends to state a law of nature, but the real 'truth' is the reverse: families with daughters want a rich husband.",
+          "why": "The narrator states as a universal truth something everyone knows is the opposite: the literal meaning and the intended meaning pull apart."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
+        "label": "Project Gutenberg #1342",
         "url": "https://www.gutenberg.org/ebooks/1342"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "tell-tale",
@@ -386,15 +411,16 @@
         {
           "id": "first-person-narrator",
           "quote": "why will you say that I am mad?",
-          "note": "He denies madness in broken, frantic syntax: the way he speaks proves the opposite of what he says."
+          "note": "He denies madness in broken, frantic syntax: the way he speaks proves the opposite of what he says.",
+          "why": "An 'I' tells his own story and insists he is not mad, while his frantic dashes and repetitions suggest he is: we cannot trust him."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Poe+Tell-Tale+Heart"
+        "label": "Project Gutenberg #2148",
+        "url": "https://www.gutenberg.org/ebooks/2148"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "rj-stars",
@@ -409,15 +435,16 @@
         {
           "id": "foreshadowing",
           "quote": "Some consequence yet hanging in the stars",
-          "note": "Romeo senses that the party will start a chain of events ending in death; the audience, told by the Prologue, already knows."
+          "note": "Romeo senses that the party will start a chain of events ending in death; the audience, told by the Prologue, already knows.",
+          "why": "Romeo predicts a 'consequence' beginning tonight and ending in 'death', which the rest of the play fulfils."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
+        "label": "Project Gutenberg #1513",
         "url": "https://www.gutenberg.org/ebooks/1513"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "macbeth-duncan",
@@ -432,15 +459,16 @@
         {
           "id": "dramatic-irony",
           "quote": "He was a gentleman on whom I built\nAn absolute trust",
-          "note": "Duncan repeats his mistake at once: we know Macbeth already imagines killing him."
+          "note": "Duncan repeats his mistake at once: we know Macbeth already imagines killing him.",
+          "why": "The audience knows Macbeth is already planning murder; Duncan does not, so his words mean more than he realises."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
+        "label": "Project Gutenberg #1533",
         "url": "https://www.gutenberg.org/ebooks/1533"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "to-be",
@@ -455,25 +483,28 @@
         {
           "id": "soliloquy",
           "quote": "To be, or not to be: that is the question",
-          "note": "Alone on stage, Hamlet thinks aloud: we watch indecision from inside."
+          "note": "Alone on stage, Hamlet thinks aloud: we watch indecision from inside.",
+          "why": "Hamlet is alone (he believes) and speaks his private thoughts aloud at length."
         },
         {
           "id": "antithesis",
           "quote": "To be, or not to be",
-          "note": "The whole dilemma fits in a balanced pair of opposites."
+          "note": "The whole dilemma fits in a balanced pair of opposites.",
+          "why": "'To be' and 'not to be' are exact opposites in parallel form."
         },
         {
           "id": "metaphor",
           "quote": "a sea of troubles",
-          "note": "Troubles are an ocean: fighting them is as hopeless as taking arms against the sea."
+          "note": "Troubles are an ocean: fighting them is as hopeless as taking arms against the sea.",
+          "why": "Troubles are called a 'sea' directly; no 'like' or 'as'."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
+        "label": "Project Gutenberg #1524",
         "url": "https://www.gutenberg.org/ebooks/1524"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "hamlet-aside",
@@ -488,15 +519,16 @@
         {
           "id": "aside",
           "quote": "A little more than kin, and less than kind",
-          "note": "Hamlet's first words are hidden from the court: from the start, he says one thing publicly and another privately."
+          "note": "Hamlet's first words are hidden from the court: from the start, he says one thing publicly and another privately.",
+          "why": "Hamlet speaks while the King and court are on stage, but the stage direction [Aside] shows they do not hear: only the audience does."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
+        "label": "Project Gutenberg #1524",
         "url": "https://www.gutenberg.org/ebooks/1524"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "hamlet-closet",
@@ -511,15 +543,16 @@
         {
           "id": "stichomythia",
           "quote": "Come, come, you answer with an idle tongue",
-          "note": "Each line is twisted back by the other speaker: 'thy father' (Claudius) becomes 'my father' (the murdered king), 'come, come' becomes 'go, go'."
+          "note": "Each line is twisted back by the other speaker: 'thy father' (Claudius) becomes 'my father' (the murdered king), 'come, come' becomes 'go, go'.",
+          "why": "Short single lines alternate between two speakers, each one echoing and twisting the other's words."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
+        "label": "Project Gutenberg #1524",
         "url": "https://www.gutenberg.org/ebooks/1524"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "wind-and-rain",
@@ -534,20 +567,22 @@
         {
           "id": "refrain",
           "quote": "With hey, ho, the wind and the rain",
-          "note": "The refrain returns in every stanza as life goes from childhood to old age; the rain never changes."
+          "note": "The refrain returns in every stanza as life goes from childhood to old age; the rain never changes.",
+          "why": "'With hey, ho, the wind and the rain' comes back as the second line of every stanza of the song."
         },
         {
           "id": "pathetic-fallacy",
           "quote": "the rain it raineth every day",
-          "note": "Endless rain gives a wistful mood to the end of a happy comedy."
+          "note": "Endless rain gives a wistful mood to the end of a happy comedy.",
+          "why": "The constant rain matches and colours the melancholy mood of the end of the play."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Twelfth+Night+Shakespeare"
+        "label": "Project Gutenberg #1526",
+        "url": "https://www.gutenberg.org/ebooks/1526"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "auld-lang-syne",
@@ -562,15 +597,16 @@
         {
           "id": "refrain",
           "quote": "For auld lang syne",
-          "note": "'For old times' sake' returns again and again, turning memory into a shared ritual."
+          "note": "'For old times' sake' returns again and again, turning memory into a shared ritual.",
+          "why": "The chorus line 'For auld lang syne' recurs after each verse and three times inside the chorus itself."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Burns+poems+songs"
+        "label": "Project Gutenberg #1279",
+        "url": "https://www.gutenberg.org/ebooks/1279"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "eveline",
@@ -585,15 +621,16 @@
         {
           "id": "personification",
           "quote": "the evening invade the avenue",
-          "note": "Evening 'invades' like an army: darkness and paralysis close in on Eveline before she has even moved."
+          "note": "Evening 'invades' like an army: darkness and paralysis close in on Eveline before she has even moved.",
+          "why": "Evening cannot literally 'invade'; an army's action is given to the coming of night."
         }
       ],
       "source": {
-        "label": "Project Gutenberg",
-        "url": "https://www.gutenberg.org/ebooks/search/?query=Joyce+Dubliners"
+        "label": "Project Gutenberg #2814",
+        "url": "https://www.gutenberg.org/ebooks/2814"
       },
       "rights": "public-domain",
-      "verified": false
+      "verified": true
     },
     {
       "id": "dylan-times",
@@ -610,7 +647,8 @@
         {
           "id": "refrain",
           "quote": "For the times they are a-changin'",
-          "note": "Each stanza warns a different group, then lands on the same line, which makes change sound unstoppable."
+          "note": "Each stanza warns a different group, then lands on the same line, which makes change sound unstoppable.",
+          "why": "The same line closes every stanza of the song."
         }
       ],
       "source": {

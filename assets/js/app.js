@@ -121,11 +121,13 @@
 			'<div class="stat"><b>' + s.mastered + ' / ' + s.total + '</b><span>devices mastered</span></div>' +
 			'<div class="stat"><b>' + S.examples.length + '</b><span>annotated extracts</span></div></div>' +
 			'<header class="major"><h2>Browse by genre</h2></header><div class="features">' + genres + '</div></section>' +
-			'<section><header class="major"><h2>Four ways to practise</h2></header><div class="posts">' +
+			'<section><header class="major"><h2>Ways to practise</h2></header><div class="posts">' +
 			post('quiz-identify', 'Extract → name the device', 'A passage with one span highlighted. Name the device, then write the effect in one sentence. Closest to how Paper 1 starts.') +
 			post('quiz-find', 'Device → find the extract', 'You get a device; pick the one passage out of four that uses it. A gentle warm-up.') +
 			post('quiz-all', 'Extract → spot all devices', 'A passage with several devices and nothing highlighted. Tick every one you can find.') +
 			post('quiz-pairs', 'Confusable pairs', 'Metaphor or symbol? Soliloquy or aside? Two choices, and the rule that tells them apart.') +
+			post('exam', 'Exam practice (Paper 1)', 'An unseen passage and a guiding question. Highlight, annotate in the margin, plan your points, then write your analysis against the clock.') +
+			post('context', 'Context and references', 'The history behind a text in simple words, so you catch its allusions. Every fact is sourced.') +
 			'</div></section>';
 		function post(h, t, p) { return '<article><h3><a href="#' + h + '">' + esc(t) + '</a></h3><p>' + esc(p) + '</p><ul class="actions"><li><a href="#' + h + '" class="button">Start</a></li></ul></article>'; }
 	}
@@ -178,6 +180,13 @@
 				'<ul class="notes">' + mine.map(function (x) { return '<li><b>Effect.</b>' + esc(x.note) + '</li>'; }).join('') + '</ul>' +
 				(others.length ? '<p class="small">Also in this extract: ' + others.map(devLink).join(', ') + '</p>' : '') + authorBox(e) + '</div>';
 		});
+		var inExams = [];
+		(S.exams || []).forEach(function (p) { p.points.forEach(function (pt) { if (pt.devices.indexOf(id) >= 0) inExams.push({ p: p, pt: pt }); }); });
+		if (inExams.length) {
+			html += '<h3>In the exam passages</h3>' + inExams.map(function (o) {
+				return '<div class="example"><blockquote class="passage">' + esc(o.pt.quote).replace(/\n/g, '<br>') + '</blockquote><p class="cite">— ' + esc(o.p.author) + ', ' + esc(o.p.title) + ' · <a href="#exam-guided-' + esc(o.p.id) + '">practise this passage</a></p><p><b>Effect.</b> ' + esc(o.pt.explanation) + '</p></div>';
+			}).join('');
+		}
 		if (d.frExample) {
 			var f = d.frExample;
 			html += '<hr class="major"><h3>En français : ' + esc(d.fr) + '</h3><blockquote class="passage">' + esc(f.text).replace(/ \/ /g, '<br>') + '</blockquote>' +
@@ -187,12 +196,37 @@
 		view.innerHTML = html;
 	}
 
+	// ---------- typed answers ----------
+	function normName(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
+	function lev(a, b) { var m = a.length, n = b.length, d = [], i, j; for (i = 0; i <= m; i++) d[i] = [i]; for (j = 0; j <= n; j++) d[0][j] = j; for (i = 1; i <= m; i++) for (j = 1; j <= n; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[m][n]; }
+	var NAMES = null;
+	function names() {
+		if (NAMES) return NAMES;
+		NAMES = [];
+		S.devices.forEach(function (d) {
+			var list = [d.term, d.id.replace(/-/g, ' ')].concat(d.aliases || []);
+			list = list.concat(d.term.split(/[()\/,;]/)).concat(d.fr.split(/[()\/,;]/));
+			uniq(list.map(normName).filter(function (x) { return x.length > 2; })).forEach(function (n) { NAMES.push({ n: n, id: d.id }); });
+		});
+		return NAMES;
+	}
+	function matchDevice(txt) {
+		var t = normName(txt); if (!t) return null;
+		var L = names(), i;
+		for (i = 0; i < L.length; i++) if (L[i].n === t) return L[i].id;
+		for (i = 0; i < L.length; i++) if (t.length >= 4 && L[i].n.indexOf(t) === 0) return L[i].id;
+		var best = null, bd = 9;
+		L.forEach(function (x) { var dd = lev(t, x.n); if (dd < bd) { bd = dd; best = x.id; } });
+		return bd <= (t.length >= 7 ? 2 : 1) ? best : null;
+	}
+	function devDatalist() { return ''; }
+
 	// ---------- quizzes ----------
 	var Q = null;
 	var MODES = {
 		identify: { title: 'Extract → name the device', intro: 'Name the highlighted device, then explain its effect in one sentence.' },
 		find: { title: 'Device → find the extract', intro: 'Which passage uses this device?' },
-		all: { title: 'Extract → spot all devices', intro: 'Tick every device you can find in the passage.' },
+		all: { title: 'Extract → spot all devices', intro: 'Find every device in the passage and type its name.' },
 		pairs: { title: 'Confusable pairs', intro: 'Two devices that are easy to mix up. Which one is highlighted?' }
 	};
 
@@ -248,7 +282,8 @@
 				it.opts.map(function (e, k) { var t = e.text.length > 220 ? e.text.slice(0, 220) + '…' : e.text; return '<button class="button extract" data-k="' + k + '">' + esc(t).replace(/\n/g, ' / ') + '</button>'; }).join('') + '</div><div id="fb"></div>';
 		} else if (Q.mode === 'all') {
 			html += '<blockquote class="passage" id="pass">' + hl(it.ex.text, []) + '</blockquote>' + citeLine(it.ex) +
-				'<div class="checks">' + it.cand.map(function (id) { return '<div><input type="checkbox" id="c-' + esc(id) + '" value="' + esc(id) + '"><label for="c-' + esc(id) + '">' + esc(S.byId[id].term) + '</label></div>'; }).join('') + '</div>' +
+				'<p>This passage contains <b>' + it.truth.length + '</b> device' + (it.truth.length > 1 ? 's' : '') + ' from the dictionary. Type each one (English or French name), then press Enter.</p>' +
+				'<div class="typed"><input type="text" id="typed-in" list="dev-list" placeholder="e.g. metaphor, anaphore…" autocomplete="off"><ul class="chips big" id="typed-chips"></ul></div>' + devDatalist() +
 				'<ul class="actions"><li><button class="button primary" id="check">Check</button></li></ul><div id="fb"></div>';
 		}
 		html += '</section>';
@@ -268,8 +303,9 @@
 					view.querySelectorAll('.options button').forEach(function (x) { x.disabled = true; if (x.getAttribute('data-id') === it.dev.id) x.classList.add('right'); });
 					if (!ok) b.classList.add('wrong');
 					grade(it.dev.id, ok); if (ok) Q.score++; Q.log.push({ id: it.dev.id, ok: ok });
-					var tells = Q.mode === 'pairs' ? it.pair.map(function (id) { return '<li><b>' + esc(S.byId[id].term) + ':</b> ' + esc(S.byId[id].tell) + '</li>'; }).join('') : '<li>' + esc(it.dev.tell) + '</li>';
-					fb.innerHTML = '<div class="feedback ' + (ok ? 'good' : 'bad') + '"><h4>' + (ok ? 'Right: ' : 'Not quite. It is ') + devLink(it.dev.id) + ' <span class="fr">' + esc(it.dev.fr) + '</span></h4><ul>' + tells + '</ul></div>' +
+					var why = it.q.why ? '<p><b>Why it is ' + esc(it.dev.term.toLowerCase()) + ' here:</b> ' + esc(it.q.why) + '</p>' : '';
+					var tells = Q.mode === 'pairs' ? '<ul>' + it.pair.map(function (id) { return '<li><b>' + esc(S.byId[id].term) + ':</b> ' + esc(S.byId[id].tell) + '</li>'; }).join('') + '</ul>' : '<p class="small"><b>Definition:</b> ' + esc(it.dev.definition) + ' <b>How to tell:</b> ' + esc(it.dev.tell) + '</p>';
+					fb.innerHTML = '<div class="feedback ' + (ok ? 'good' : 'bad') + '"><h4>' + (ok ? 'Right: ' : 'Not quite. It is ') + devLink(it.dev.id) + ' <span class="fr">' + esc(it.dev.fr) + '</span></h4>' + why + tells + '</div>' +
 						'<div class="effect-box"><label for="eff">Now the part that earns marks: what is the effect? Write one sentence.</label><textarea id="eff" placeholder="The ' + esc(it.dev.term.toLowerCase()) + ' … which suggests …"></textarea>' +
 						'<ul class="actions"><li><button class="button" id="reveal">Compare with a model answer</button></li></ul><div id="model"></div></div>' + nextBtn();
 					document.getElementById('reveal').addEventListener('click', function () { document.getElementById('model').innerHTML = '<div class="feedback"><b>Model:</b> ' + esc(it.q.note) + '</div>'; });
@@ -284,30 +320,34 @@
 					if (!ok) b.classList.add('wrong');
 					grade(it.dev.id, ok); if (ok) Q.score++; Q.log.push({ id: it.dev.id, ok: ok });
 					var q = it.right.devices.filter(function (x) { return x.id === it.dev.id; })[0];
-					fb.innerHTML = '<div class="feedback ' + (ok ? 'good' : 'bad') + '"><h4>' + (ok ? 'Right.' : 'Not this one.') + ' Here is the ' + esc(it.dev.term.toLowerCase()) + ':</h4><blockquote class="passage">' + hl(it.right.text, [{ quote: q.quote, cls: 'on' }]) + '</blockquote>' + citeLine(it.right) + '<p><b>Effect.</b> ' + esc(q.note) + '</p></div>' + nextBtn();
+					fb.innerHTML = '<div class="feedback ' + (ok ? 'good' : 'bad') + '"><h4>' + (ok ? 'Right.' : 'Not this one.') + ' Here is the ' + esc(it.dev.term.toLowerCase()) + ':</h4><p class="small"><b>Definition:</b> ' + esc(it.dev.definition) + '</p><blockquote class="passage">' + hl(it.right.text, [{ quote: q.quote, cls: 'on' }]) + '</blockquote>' + citeLine(it.right) + (q.why ? '<p><b>Why it is ' + esc(it.dev.term.toLowerCase()) + ':</b> ' + esc(q.why) + '</p>' : '') + '<p><b>Effect.</b> ' + esc(q.note) + '</p></div>' + nextBtn();
 					onNext();
 				});
 			});
 		} else if (Q.mode === 'all') {
+			var typed = [], inp = document.getElementById('typed-in'), chipsEl = document.getElementById('typed-chips');
+			function drawChips() { chipsEl.innerHTML = typed.map(function (t, k) { return '<li data-k="' + k + '">' + esc(t.label) + ' <a href="#" title="remove">×</a></li>'; }).join(''); chipsEl.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function (ev) { ev.preventDefault(); typed.splice(+a.parentNode.getAttribute('data-k'), 1); drawChips(); }); }); }
+			function addTyped() { var v = inp.value.trim(); if (!v) return; var id = matchDevice(v); typed.push({ raw: v, id: id, label: id ? S.byId[id].term : v + ' (?)' }); inp.value = ''; drawChips(); }
+			inp.addEventListener('keydown', function (ev) { if (ev.key === 'Enter') { ev.preventDefault(); addTyped(); } });
+			inp.addEventListener('change', function () { if (S.byId[matchDevice(inp.value) || '']) addTyped(); });
+			inp.focus();
 			document.getElementById('check').addEventListener('click', function () {
-				var picked = [].map.call(view.querySelectorAll('.checks input:checked'), function (x) { return x.value; });
-				var hits = 0;
-				it.cand.forEach(function (id) {
-					var inp = document.getElementById('c-' + id), lab = inp.nextElementSibling, t = it.truth.indexOf(id) >= 0, p = picked.indexOf(id) >= 0;
-					inp.disabled = true;
-					if (t && p) { lab.className = 'hit'; lab.textContent += ' ✓'; hits++; }
-					else if (t) { lab.className = 'miss'; lab.textContent += ' (missed)'; }
-					else if (p) { lab.className = 'miss'; lab.textContent += ' (not here)'; }
-				});
-				it.truth.forEach(function (id) { grade(id, picked.indexOf(id) >= 0); });
-				var falsePos = picked.filter(function (id) { return it.truth.indexOf(id) < 0; }).length;
-				var ok = hits === it.truth.length && !falsePos; if (ok) Q.score++;
+				addTyped();
+				var ids = uniq(typed.map(function (t) { return t.id; }).filter(Boolean));
+				var hits = it.truth.filter(function (id) { return ids.indexOf(id) >= 0; });
+				var missed = it.truth.filter(function (id) { return ids.indexOf(id) < 0; });
+				var wrong = typed.filter(function (t) { return !t.id || it.truth.indexOf(t.id) < 0; });
+				it.truth.forEach(function (id) { grade(id, ids.indexOf(id) >= 0); });
+				var ok = !missed.length && !wrong.length; if (ok) Q.score++;
 				Q.log.push({ id: it.truth.join(', '), ok: ok });
+				inp.disabled = true; this.disabled = true;
 				var spans = it.ex.devices.map(function (x, n) { return { quote: x.quote, label: n + 1 }; });
 				document.getElementById('pass').innerHTML = hl(it.ex.text, spans);
-				this.disabled = true;
-				fb.innerHTML = '<div class="feedback ' + (ok ? 'good' : 'bad') + '"><h4>' + hits + ' of ' + it.truth.length + ' found' + (falsePos ? ', ' + falsePos + ' not in this passage' : '') + '</h4><ol>' +
-					it.ex.devices.map(function (x) { return '<li><b>' + devLink(x.id) + '</b>: ' + esc(x.note) + '</li>'; }).join('') + '</ol></div>' + nextBtn();
+				fb.innerHTML = '<div class="feedback ' + (ok ? 'good' : 'bad') + '"><h4>' + hits.length + ' of ' + it.truth.length + ' found</h4>' +
+					(hits.length ? '<p><b>Found:</b> ' + hits.map(devLink).join(', ') + '</p>' : '') +
+					(missed.length ? '<p><b>Missed:</b> ' + missed.map(devLink).join(', ') + '</p>' : '') +
+					(wrong.length ? '<p><b>Not in this passage' + (wrong.some(function (t) { return !t.id; }) ? ' or not recognised' : '') + ':</b> ' + wrong.map(function (t) { return esc(t.raw); }).join(', ') + '</p>' : '') +
+					'<ol>' + it.ex.devices.map(function (x) { return '<li><b>' + devLink(x.id) + '</b>: ' + esc(x.why || '') + ' <i>Effect:</i> ' + esc(x.note) + '</li>'; }).join('') + '</ol></div>' + nextBtn();
 				onNext();
 			});
 		}
@@ -487,6 +527,11 @@
 			'<h3>Credits</h3><p>Design: <a href="https://html5up.net/editorial" target="_blank" rel="noopener">Editorial by HTML5 UP</a>, licensed <a href="https://html5up.net/license" target="_blank" rel="noopener">CC BY 3.0</a>. Icons: Font Awesome. All content is stored as JSON in the <code>data/</code> folder.</p></section>';
 	}
 
+	// ---------- shared API for other modules (exam.js) ----------
+	var EXTRA = [];
+	window.LD = { S: S, esc: esc, hl: hl, store: store, uniq: uniq, devLink: devLink, matchDevice: matchDevice, cfg: function () { return cfg(); },
+		addRoute: function (re, fn) { EXTRA.push([re, fn]); }, view: view };
+
 	// ---------- router ----------
 	function route() {
 		var h = location.hash.replace(/^#/, '') || 'home';
@@ -499,13 +544,20 @@
 		else if (h === 'analyse') analyse();
 		else if (h === 'progress') progress();
 		else if (h === 'about') about();
-		else home();
+		else {
+			var hit = EXTRA.filter(function (r) { return r[0].test(h); })[0];
+			if (hit) hit[1](h.match(hit[0])); else home();
+		}
 		sideStats();
 		window.scrollTo(0, 0);
 	}
 
-	function init(dev, ex, au) {
+	function init(dev, ex, au, exams, ctx) {
 		S.devices = dev.devices; S.families = dev.families; S.genres = dev.genres; S.examples = ex.examples; S.authors = au;
+		S.exams = exams.passages; S.contexts = ctx.entries;
+		var dl = document.createElement('datalist'); dl.id = 'dev-list';
+		dl.innerHTML = S.devices.map(function (d) { return '<option value="' + esc(d.term) + '">'; }).join('') + S.devices.map(function (d) { return '<option value="' + esc(d.fr.split(/[(,]/)[0].trim()) + '">'; }).join('');
+		document.body.appendChild(dl);
 		S.devices.forEach(function (d) { S.byId[d.id] = d; });
 		S.families.forEach(function (f) { S.famById[f.id] = f; });
 		S.genres.forEach(function (g) { S.genreById[g.id] = g; });
@@ -517,7 +569,7 @@
 	}
 
 	function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ': HTTP ' + r.status); return r.json(); }); }
-	Promise.all([getJSON('data/devices.json'), getJSON('data/examples.json'), getJSON('data/authors.json')])
-		.then(function (r) { init(r[0], r[1], r[2]); })
+	Promise.all([getJSON('data/devices.json'), getJSON('data/examples.json'), getJSON('data/authors.json'), getJSON('data/exams.json'), getJSON('data/contexts.json')])
+		.then(function (r) { init(r[0], r[1], r[2], r[3], r[4]); })
 		.catch(function (e) { view.innerHTML = '<section><h2>Could not load the data</h2><p>' + esc(e.message) + '</p><p class="muted">If you opened index.html straight from your disk, run a small local server instead (for example <code>python3 -m http.server</code>).</p></section>'; });
 })();
